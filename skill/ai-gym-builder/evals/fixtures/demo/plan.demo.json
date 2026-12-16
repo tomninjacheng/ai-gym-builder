@@ -1,0 +1,931 @@
+{
+  "schema_version": 1,
+  "kind": "plan",
+  "updated": "2027-05-02",
+  "profile": {
+    "nickname": "Riley",
+    "age_range": "25-34",
+    "units": {
+      "weight": "kg",
+      "distance": "km"
+    },
+    "goal": {
+      "type": "lift_target",
+      "detail": "Squat 120 kg for one rep and put on some muscle",
+      "why": "I want to feel strong again after a year off",
+      "target": {
+        "exercise": "back_squat",
+        "value": 120,
+        "by": "2027-05-22"
+      }
+    },
+    "training_age": "1_to_3",
+    "knows_rpe": false,
+    "injuries": [
+      {
+        "area": "left_shoulder",
+        "label": "Left shoulder",
+        "history": "Impingement two years ago from a lot of overhead pressing. Physio cleared it, still pinches with arms behind the head.",
+        "status": "managing",
+        "professional_advice": "Physio said to skip behind-the-neck work and upright rows, and keep presses below a sharp-pain level.",
+        "avoid": [
+          "behind_neck_press",
+          "upright_row",
+          "bench_dip"
+        ],
+        "swaps": [
+          {
+            "from": "overhead_press",
+            "to": "landmine_press",
+            "when": "sore"
+          },
+          {
+            "from": "pull_up",
+            "to": "lat_pulldown",
+            "when": "sore"
+          },
+          {
+            "from": "lateral_raise",
+            "to": "cable_y_raise",
+            "when": "stiff"
+          }
+        ],
+        "stop_signs": [
+          "Sharp or catching pain in the shoulder",
+          "Pain, tingling or numbness down the arm",
+          "Shoulder pain that wakes you at night"
+        ],
+        "daily_check": true
+      }
+    ],
+    "gym": {
+      "type": "commercial",
+      "missing": []
+    },
+    "other_training": [
+      {
+        "type": "run",
+        "day": "sun",
+        "note": "Easy 5 km with a friend"
+      }
+    ],
+    "devices": [
+      "apple_watch"
+    ],
+    "data_path": "manual"
+  },
+  "block": {
+    "name": "Block 2: build",
+    "start": "2027-04-12",
+    "end": "2027-05-23",
+    "weeks": 6,
+    "deload_weeks": [
+      5
+    ],
+    "test_weeks": [
+      {
+        "week": 6,
+        "exercises": [
+          "back_squat"
+        ],
+        "note": "Work up to a heavy single on Saturday. Coach sets the attempts in week 5."
+      }
+    ]
+  },
+  "weekly_layout": {
+    "mon": "A",
+    "tue": "B",
+    "wed": null,
+    "thu": "C",
+    "fri": null,
+    "sat": "D",
+    "sun": "run"
+  },
+  "sessions": {
+    "A": {
+      "name": "Upper A",
+      "color": "red",
+      "focus": [
+        "chest",
+        "back"
+      ],
+      "exercises": [
+        {
+          "id": "bench_press",
+          "name": "Bench press",
+          "primary_muscle": "chest",
+          "secondary_muscles": [
+            "triceps",
+            "shoulders"
+          ],
+          "equipment": "barbell",
+          "load_type": "total",
+          "sets": 4,
+          "rep_min": 5,
+          "rep_max": 8,
+          "target_rpe": 8,
+          "rest_sec": 180,
+          "weight": 75.0,
+          "step": 2.5,
+          "cue": "Shoulder blades pinned, bar to lower chest",
+          "main_lift": true
+        },
+        {
+          "id": "chest_supported_row",
+          "name": "Chest-supported row",
+          "primary_muscle": "back",
+          "secondary_muscles": [
+            "biceps"
+          ],
+          "equipment": "dumbbell",
+          "load_type": "per_dumbbell",
+          "sets": 4,
+          "rep_min": 8,
+          "rep_max": 12,
+          "target_rpe": 8,
+          "rest_sec": 120,
+          "weight": 28.0,
+          "step": 2,
+          "cue": "Chest stays on the pad, elbows to hips"
+        },
+        {
+          "id": "incline_db_press",
+          "name": "Incline dumbbell press",
+          "primary_muscle": "chest",
+          "secondary_muscles": [
+            "shoulders"
+          ],
+          "equipment": "dumbbell",
+          "load_type": "per_dumbbell",
+          "sets": 3,
+          "rep_min": 8,
+          "rep_max": 12,
+          "target_rpe": 8,
+          "rest_sec": 120,
+          "weight": 26.0,
+          "step": 2,
+          "cue": "Low incline, elbows at 45 degrees"
+        },
+        {
+          "id": "lat_pulldown",
+          "name": "Lat pulldown",
+          "primary_muscle": "back",
+          "secondary_muscles": [
+            "biceps"
+          ],
+          "equipment": "cable",
+          "load_type": "stack",
+          "sets": 3,
+          "rep_min": 10,
+          "rep_max": 12,
+          "target_rpe": 8,
+          "rest_sec": 90,
+          "weight": 60.0,
+          "step": 5,
+          "cue": "Pull to the top of the chest, no swinging"
+        },
+        {
+          "id": "db_curl",
+          "name": "Dumbbell curl",
+          "primary_muscle": "biceps",
+          "equipment": "dumbbell",
+          "load_type": "per_dumbbell",
+          "sets": 2,
+          "rep_min": 10,
+          "rep_max": 15,
+          "target_rpe": 9,
+          "rest_sec": 60,
+          "weight": 13.0,
+          "step": 1,
+          "cue": "Elbows still, slow on the way down"
+        },
+        {
+          "id": "cable_pushdown",
+          "name": "Cable pushdown",
+          "primary_muscle": "triceps",
+          "equipment": "cable",
+          "load_type": "stack",
+          "sets": 2,
+          "rep_min": 10,
+          "rep_max": 15,
+          "target_rpe": 9,
+          "rest_sec": 60,
+          "weight": 27.5,
+          "step": 2.5,
+          "cue": "Elbows pinned to your sides"
+        }
+      ],
+      "cardio": {
+        "type": "bike",
+        "minutes": 10,
+        "intensity": "easy",
+        "note": "Cool down, easy spin"
+      }
+    },
+    "B": {
+      "name": "Lower A",
+      "color": "blue",
+      "focus": [
+        "quads",
+        "hamstrings"
+      ],
+      "exercises": [
+        {
+          "id": "back_squat",
+          "name": "Back squat",
+          "primary_muscle": "quads",
+          "secondary_muscles": [
+            "glutes"
+          ],
+          "equipment": "barbell",
+          "load_type": "total",
+          "sets": 4,
+          "rep_min": 4,
+          "rep_max": 6,
+          "target_rpe": 8,
+          "rest_sec": 210,
+          "weight": 105.0,
+          "step": 2.5,
+          "cue": "Brace, sit between the hips, drive the floor away",
+          "main_lift": true
+        },
+        {
+          "id": "romanian_deadlift",
+          "name": "Romanian deadlift",
+          "primary_muscle": "hamstrings",
+          "secondary_muscles": [
+            "glutes"
+          ],
+          "equipment": "barbell",
+          "load_type": "total",
+          "sets": 3,
+          "rep_min": 6,
+          "rep_max": 8,
+          "target_rpe": 8,
+          "rest_sec": 150,
+          "weight": 85.0,
+          "step": 2.5,
+          "cue": "Soft knees, push the hips back, bar close to the legs"
+        },
+        {
+          "id": "leg_press",
+          "name": "Leg press",
+          "primary_muscle": "quads",
+          "secondary_muscles": [
+            "glutes"
+          ],
+          "equipment": "machine",
+          "load_type": "stack",
+          "sets": 3,
+          "rep_min": 10,
+          "rep_max": 12,
+          "target_rpe": 8,
+          "rest_sec": 120,
+          "weight": 150.0,
+          "step": 5,
+          "cue": "Full depth without the low back lifting"
+        },
+        {
+          "id": "standing_calf_raise",
+          "name": "Standing calf raise",
+          "primary_muscle": "calves",
+          "equipment": "machine",
+          "load_type": "stack",
+          "sets": 3,
+          "rep_min": 10,
+          "rep_max": 15,
+          "target_rpe": 9,
+          "rest_sec": 60,
+          "weight": 65.0,
+          "step": 5,
+          "cue": "Pause at the bottom, full stretch"
+        },
+        {
+          "id": "plank",
+          "name": "Plank",
+          "primary_muscle": "core",
+          "equipment": "bodyweight",
+          "load_type": "bodyweight_plus",
+          "sets": 3,
+          "rep_min": 30,
+          "rep_max": 60,
+          "timed": true,
+          "target_rpe": 7,
+          "rest_sec": 60,
+          "weight": 0,
+          "step": 2.5,
+          "cue": "Squeeze glutes, ribs down"
+        }
+      ]
+    },
+    "C": {
+      "name": "Upper B",
+      "color": "yellow",
+      "focus": [
+        "shoulders",
+        "back"
+      ],
+      "exercises": [
+        {
+          "id": "overhead_press",
+          "name": "Overhead press",
+          "primary_muscle": "shoulders",
+          "secondary_muscles": [
+            "triceps"
+          ],
+          "equipment": "barbell",
+          "load_type": "total",
+          "sets": 3,
+          "rep_min": 6,
+          "rep_max": 8,
+          "target_rpe": 7.5,
+          "rest_sec": 150,
+          "weight": 47.5,
+          "step": 2.5,
+          "cue": "Bar in front of the face, head through at the top",
+          "main_lift": true
+        },
+        {
+          "id": "pull_up",
+          "name": "Pull-up",
+          "primary_muscle": "back",
+          "secondary_muscles": [
+            "biceps"
+          ],
+          "equipment": "bodyweight",
+          "load_type": "bodyweight_plus",
+          "sets": 3,
+          "rep_min": 5,
+          "rep_max": 8,
+          "target_rpe": 8,
+          "rest_sec": 120,
+          "weight": 0,
+          "step": 2.5,
+          "cue": "Full hang to chin over the bar"
+        },
+        {
+          "id": "db_bench_press",
+          "name": "Flat dumbbell press",
+          "primary_muscle": "chest",
+          "secondary_muscles": [
+            "triceps"
+          ],
+          "equipment": "dumbbell",
+          "load_type": "per_dumbbell",
+          "sets": 3,
+          "rep_min": 8,
+          "rep_max": 12,
+          "target_rpe": 8,
+          "rest_sec": 120,
+          "weight": 30.0,
+          "step": 2,
+          "cue": "Stop just short of the chest"
+        },
+        {
+          "id": "seated_cable_row",
+          "name": "Seated cable row",
+          "primary_muscle": "back",
+          "secondary_muscles": [
+            "biceps"
+          ],
+          "equipment": "cable",
+          "load_type": "stack",
+          "sets": 3,
+          "rep_min": 10,
+          "rep_max": 12,
+          "target_rpe": 8,
+          "rest_sec": 90,
+          "weight": 65.0,
+          "step": 5,
+          "cue": "Tall chest, squeeze the shoulder blades"
+        },
+        {
+          "id": "lateral_raise",
+          "name": "Lateral raise",
+          "primary_muscle": "shoulders",
+          "equipment": "dumbbell",
+          "load_type": "per_dumbbell",
+          "sets": 3,
+          "rep_min": 12,
+          "rep_max": 15,
+          "target_rpe": 9,
+          "rest_sec": 60,
+          "weight": 9.0,
+          "step": 1,
+          "cue": "Lead with the elbows, stop at shoulder height"
+        },
+        {
+          "id": "face_pull",
+          "name": "Face pull",
+          "primary_muscle": "shoulders",
+          "secondary_muscles": [
+            "back"
+          ],
+          "equipment": "cable",
+          "load_type": "stack",
+          "sets": 2,
+          "rep_min": 12,
+          "rep_max": 15,
+          "target_rpe": 8,
+          "rest_sec": 60,
+          "weight": 22.5,
+          "step": 2.5,
+          "cue": "Pull to the eyes, thumbs back"
+        }
+      ]
+    },
+    "D": {
+      "name": "Lower B",
+      "color": "green",
+      "focus": [
+        "glutes",
+        "hamstrings"
+      ],
+      "exercises": [
+        {
+          "id": "trap_bar_deadlift",
+          "name": "Trap bar deadlift",
+          "primary_muscle": "glutes",
+          "secondary_muscles": [
+            "hamstrings",
+            "quads"
+          ],
+          "equipment": "barbell",
+          "load_type": "total",
+          "sets": 3,
+          "rep_min": 4,
+          "rep_max": 6,
+          "target_rpe": 8,
+          "rest_sec": 210,
+          "weight": 135.0,
+          "step": 5,
+          "cue": "Push the floor away, stand tall, no lean back",
+          "main_lift": true
+        },
+        {
+          "id": "bulgarian_split_squat",
+          "name": "Bulgarian split squat",
+          "primary_muscle": "quads",
+          "secondary_muscles": [
+            "glutes"
+          ],
+          "equipment": "dumbbell",
+          "load_type": "per_dumbbell",
+          "sets": 3,
+          "rep_min": 8,
+          "rep_max": 10,
+          "target_rpe": 8,
+          "rest_sec": 90,
+          "weight": 16.0,
+          "step": 2,
+          "cue": "Reps are per leg, front knee tracks the toes"
+        },
+        {
+          "id": "lying_leg_curl",
+          "name": "Lying leg curl",
+          "primary_muscle": "hamstrings",
+          "equipment": "machine",
+          "load_type": "stack",
+          "sets": 3,
+          "rep_min": 10,
+          "rep_max": 12,
+          "target_rpe": 8,
+          "rest_sec": 75,
+          "weight": 37.5,
+          "step": 2.5,
+          "cue": "Hips down on the pad"
+        },
+        {
+          "id": "hip_thrust",
+          "name": "Barbell hip thrust",
+          "primary_muscle": "glutes",
+          "secondary_muscles": [
+            "hamstrings"
+          ],
+          "equipment": "barbell",
+          "load_type": "total",
+          "sets": 3,
+          "rep_min": 8,
+          "rep_max": 12,
+          "target_rpe": 8,
+          "rest_sec": 120,
+          "weight": 95.0,
+          "step": 5,
+          "cue": "Chin tucked, pause at the top"
+        },
+        {
+          "id": "seated_calf_raise",
+          "name": "Seated calf raise",
+          "primary_muscle": "calves",
+          "equipment": "machine",
+          "load_type": "stack",
+          "sets": 3,
+          "rep_min": 12,
+          "rep_max": 15,
+          "target_rpe": 9,
+          "rest_sec": 60,
+          "weight": 45.0,
+          "step": 5,
+          "cue": "Slow down, pause in the stretch"
+        },
+        {
+          "id": "hanging_knee_raise",
+          "name": "Hanging knee raise",
+          "primary_muscle": "core",
+          "equipment": "bodyweight",
+          "load_type": "bodyweight_plus",
+          "sets": 3,
+          "rep_min": 10,
+          "rep_max": 15,
+          "target_rpe": 8,
+          "rest_sec": 60,
+          "weight": 0,
+          "step": 2.5,
+          "cue": "No swinging, curl the hips up"
+        }
+      ]
+    },
+    "run": {
+      "name": "Easy run",
+      "color": "white",
+      "exercises": [],
+      "cardio": {
+        "type": "run",
+        "minutes": 30,
+        "intensity": "easy",
+        "note": "Conversational pace. Keep it easy so Monday stays strong."
+      }
+    }
+  },
+  "progression": {
+    "rule": "double_progression",
+    "deload": {
+      "sets_multiplier": 0.6,
+      "rpe_cap": 7
+    },
+    "notes": "Hit the top of the rep range on every set at or under target RPE, then add one step next time. Miss the bottom of the range two sessions in a row, then drop one step."
+  },
+  "changes": [
+    {
+      "date": "2027-02-14",
+      "by": "coach",
+      "what": "Block 1 created",
+      "why": "Built from Riley's setup answers"
+    },
+    {
+      "date": "2027-03-16",
+      "by": "coach",
+      "what": "Lat pulldown 55 to 60 kg",
+      "why": "All 3 sets at 12 reps or more on 15 Mar",
+      "exercise": "lat_pulldown",
+      "field": "weight",
+      "from": 55,
+      "to": 60.0
+    },
+    {
+      "date": "2027-03-17",
+      "by": "coach",
+      "what": "Back squat 95 to 97.5 kg",
+      "why": "All 4 sets at 6 reps or more on 16 Mar",
+      "exercise": "back_squat",
+      "field": "weight",
+      "from": 95,
+      "to": 97.5
+    },
+    {
+      "date": "2027-03-19",
+      "by": "coach",
+      "what": "Overhead press 42.5 to 45 kg",
+      "why": "All 3 sets at 8 reps or more on 18 Mar",
+      "exercise": "overhead_press",
+      "field": "weight",
+      "from": 42.5,
+      "to": 45.0
+    },
+    {
+      "date": "2027-03-19",
+      "by": "coach",
+      "what": "Seated cable row 60 to 65 kg",
+      "why": "All 3 sets at 12 reps or more on 18 Mar",
+      "exercise": "seated_cable_row",
+      "field": "weight",
+      "from": 60,
+      "to": 65.0
+    },
+    {
+      "date": "2027-03-19",
+      "by": "coach",
+      "what": "Face pull 20 to 22.5 kg",
+      "why": "All 2 sets at 15 reps or more on 18 Mar",
+      "exercise": "face_pull",
+      "field": "weight",
+      "from": 20,
+      "to": 22.5
+    },
+    {
+      "date": "2027-03-21",
+      "by": "coach",
+      "what": "Trap bar deadlift 120 to 125 kg",
+      "why": "All 3 sets at 6 reps or more on 20 Mar",
+      "exercise": "trap_bar_deadlift",
+      "field": "weight",
+      "from": 120,
+      "to": 125.0
+    },
+    {
+      "date": "2027-03-21",
+      "by": "coach",
+      "what": "Bulgarian split squat 16 to 18 kg",
+      "why": "All 3 sets at 10 reps or more on 20 Mar",
+      "exercise": "bulgarian_split_squat",
+      "field": "weight",
+      "from": 16,
+      "to": 18.0
+    },
+    {
+      "date": "2027-03-21",
+      "by": "coach",
+      "what": "Lying leg curl 35 to 37.5 kg",
+      "why": "All 3 sets at 12 reps or more on 20 Mar",
+      "exercise": "lying_leg_curl",
+      "field": "weight",
+      "from": 35,
+      "to": 37.5
+    },
+    {
+      "date": "2027-03-23",
+      "by": "coach",
+      "what": "Dumbbell curl 12 to 13 kg",
+      "why": "All 2 sets at 15 reps or more on 22 Mar",
+      "exercise": "db_curl",
+      "field": "weight",
+      "from": 12,
+      "to": 13.0
+    },
+    {
+      "date": "2027-03-24",
+      "by": "coach",
+      "what": "Romanian deadlift 80 to 82.5 kg",
+      "why": "All 3 sets at 8 reps or more on 23 Mar",
+      "exercise": "romanian_deadlift",
+      "field": "weight",
+      "from": 80,
+      "to": 82.5
+    },
+    {
+      "date": "2027-03-24",
+      "by": "coach",
+      "what": "Leg press 140 to 145 kg",
+      "why": "All 3 sets at 12 reps or more on 23 Mar",
+      "exercise": "leg_press",
+      "field": "weight",
+      "from": 140,
+      "to": 145.0
+    },
+    {
+      "date": "2027-03-28",
+      "by": "coach",
+      "what": "Trap bar deadlift 125 to 130 kg",
+      "why": "All 3 sets at 6 reps or more on 27 Mar",
+      "exercise": "trap_bar_deadlift",
+      "field": "weight",
+      "from": 125.0,
+      "to": 130.0
+    },
+    {
+      "date": "2027-03-28",
+      "by": "coach",
+      "what": "Seated calf raise 40 to 45 kg",
+      "why": "All 3 sets at 15 reps or more on 27 Mar",
+      "exercise": "seated_calf_raise",
+      "field": "weight",
+      "from": 40,
+      "to": 45.0
+    },
+    {
+      "date": "2027-03-30",
+      "by": "coach",
+      "what": "Bench press 70 to 72.5 kg",
+      "why": "All 4 sets at 8 reps or more on 29 Mar",
+      "exercise": "bench_press",
+      "field": "weight",
+      "from": 70,
+      "to": 72.5
+    },
+    {
+      "date": "2027-03-31",
+      "by": "coach",
+      "what": "Back squat 97.5 to 100 kg",
+      "why": "All 4 sets at 6 reps or more on 30 Mar",
+      "exercise": "back_squat",
+      "field": "weight",
+      "from": 97.5,
+      "to": 100.0
+    },
+    {
+      "date": "2027-04-04",
+      "by": "coach",
+      "what": "Bulgarian split squat 18 to 16 kg",
+      "why": "Missed the bottom of the rep range two sessions running, last on 3 Apr",
+      "exercise": "bulgarian_split_squat",
+      "field": "weight",
+      "from": 18.0,
+      "to": 16.0
+    },
+    {
+      "date": "2027-04-11",
+      "by": "coach",
+      "what": "Block 2 started: same sessions, squat test moved to week 6",
+      "why": "Block 1 done with 30 of 32 lifting sessions finished and every main lift up"
+    },
+    {
+      "date": "2027-04-13",
+      "by": "coach",
+      "what": "Bench press 72.5 to 75 kg",
+      "why": "All 4 sets at 8 reps or more on 12 Apr",
+      "exercise": "bench_press",
+      "field": "weight",
+      "from": 72.5,
+      "to": 75.0
+    },
+    {
+      "date": "2027-04-13",
+      "by": "coach",
+      "what": "Chest-supported row 26 to 28 kg",
+      "why": "All 4 sets at 12 reps or more on 12 Apr",
+      "exercise": "chest_supported_row",
+      "field": "weight",
+      "from": 26,
+      "to": 28.0
+    },
+    {
+      "date": "2027-04-13",
+      "by": "coach",
+      "what": "Incline dumbbell press 24 to 26 kg",
+      "why": "All 3 sets at 12 reps or more on 12 Apr",
+      "exercise": "incline_db_press",
+      "field": "weight",
+      "from": 24,
+      "to": 26.0
+    },
+    {
+      "date": "2027-04-13",
+      "by": "coach",
+      "what": "Cable pushdown 25 to 27.5 kg",
+      "why": "All 2 sets at 15 reps or more on 12 Apr",
+      "exercise": "cable_pushdown",
+      "field": "weight",
+      "from": 25,
+      "to": 27.5
+    },
+    {
+      "date": "2027-04-16",
+      "by": "coach",
+      "what": "Flat dumbbell press 28 to 30 kg",
+      "why": "All 3 sets at 12 reps or more on 15 Apr",
+      "exercise": "db_bench_press",
+      "field": "weight",
+      "from": 28,
+      "to": 30.0
+    },
+    {
+      "date": "2027-04-16",
+      "by": "coach",
+      "what": "Lateral raise 8 to 9 kg",
+      "why": "All 3 sets at 15 reps or more on 15 Apr",
+      "exercise": "lateral_raise",
+      "field": "weight",
+      "from": 8,
+      "to": 9.0
+    },
+    {
+      "date": "2027-04-18",
+      "by": "coach",
+      "what": "Trap bar deadlift 130 to 135 kg",
+      "why": "All 3 sets at 6 reps or more on 17 Apr",
+      "exercise": "trap_bar_deadlift",
+      "field": "weight",
+      "from": 130.0,
+      "to": 135.0
+    },
+    {
+      "date": "2027-04-18",
+      "by": "coach",
+      "what": "Bulgarian split squat 16 to 18 kg",
+      "why": "All 3 sets at 10 reps or more on 17 Apr",
+      "exercise": "bulgarian_split_squat",
+      "field": "weight",
+      "from": 16.0,
+      "to": 18.0
+    },
+    {
+      "date": "2027-04-18",
+      "by": "coach",
+      "what": "Barbell hip thrust 90 to 95 kg",
+      "why": "All 3 sets at 12 reps or more on 17 Apr",
+      "exercise": "hip_thrust",
+      "field": "weight",
+      "from": 90,
+      "to": 95.0
+    },
+    {
+      "date": "2027-04-18",
+      "by": "coach",
+      "what": "Seated calf raise 45 to 40 kg",
+      "why": "Missed the bottom of the rep range two sessions running, last on 17 Apr",
+      "exercise": "seated_calf_raise",
+      "field": "weight",
+      "from": 45.0,
+      "to": 40.0
+    },
+    {
+      "date": "2027-04-21",
+      "by": "coach",
+      "what": "Back squat 100 to 102.5 kg",
+      "why": "All 4 sets at 6 reps or more on 20 Apr",
+      "exercise": "back_squat",
+      "field": "weight",
+      "from": 100.0,
+      "to": 102.5
+    },
+    {
+      "date": "2027-04-21",
+      "by": "coach",
+      "what": "Romanian deadlift 82.5 to 85 kg",
+      "why": "All 3 sets at 8 reps or more on 20 Apr",
+      "exercise": "romanian_deadlift",
+      "field": "weight",
+      "from": 82.5,
+      "to": 85.0
+    },
+    {
+      "date": "2027-04-21",
+      "by": "coach",
+      "what": "Standing calf raise 60 to 65 kg",
+      "why": "All 3 sets at 15 reps or more on 20 Apr",
+      "exercise": "standing_calf_raise",
+      "field": "weight",
+      "from": 60,
+      "to": 65.0
+    },
+    {
+      "date": "2027-04-25",
+      "by": "coach",
+      "what": "Seated calf raise 40 to 45 kg",
+      "why": "All 3 sets at 15 reps or more on 24 Apr",
+      "exercise": "seated_calf_raise",
+      "field": "weight",
+      "from": 40.0,
+      "to": 45.0
+    },
+    {
+      "date": "2027-04-28",
+      "by": "coach",
+      "what": "Back squat 102.5 to 105 kg",
+      "why": "All 4 sets at 6 reps or more on 27 Apr",
+      "exercise": "back_squat",
+      "field": "weight",
+      "from": 102.5,
+      "to": 105.0
+    },
+    {
+      "date": "2027-04-28",
+      "by": "coach",
+      "what": "Leg press 145 to 150 kg",
+      "why": "All 3 sets at 12 reps or more on 27 Apr",
+      "exercise": "leg_press",
+      "field": "weight",
+      "from": 145.0,
+      "to": 150.0
+    },
+    {
+      "date": "2027-04-30",
+      "by": "coach",
+      "what": "Overhead press 45 to 47.5 kg",
+      "why": "All 3 sets at 8 reps or more on 29 Apr",
+      "exercise": "overhead_press",
+      "field": "weight",
+      "from": 45.0,
+      "to": 47.5
+    },
+    {
+      "date": "2027-05-02",
+      "by": "coach",
+      "what": "Bulgarian split squat 18 to 16 kg",
+      "why": "Missed the bottom of the rep range two sessions running, last on 1 May",
+      "exercise": "bulgarian_split_squat",
+      "field": "weight",
+      "from": 18.0,
+      "to": 16.0
+    }
+  ],
+  "checkins": {
+    "platform": "claude_scheduled_task",
+    "time": "07:30",
+    "timezone": "Europe/London",
+    "when": "after_training_days",
+    "weekly_summary_day": "wed",
+    "verified_at": "2027-02-14T07:30",
+    "last_run_at": "2027-05-03T07:30"
+  }
+}

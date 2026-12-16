@@ -1,0 +1,54 @@
+name: New watch or health app
+description: Ask for, or offer to add, support for a watch, ring, scale or health app.
+labels: ["device"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The coach reads devices in this order: a built-in connector, a community connector, an exported file, a screenshot, or logging by hand. See `skill/ai-gym-builder/references/devices.md`.
+
+        Never paste your watch or account password, an API key or a token here.
+  - type: input
+    id: device
+    attributes:
+      label: Device or app
+      placeholder: e.g. Polar Vantage, Oura Ring, Withings scale
+    validations:
+      required: true
+  - type: dropdown
+    id: route
+    attributes:
+      label: How could the coach get the data?
+      multiple: true
+      options:
+        - A connector my AI already offers
+        - A community-made connector (MCP server)
+        - An export file (CSV, FIT, GPX, JSON)
+        - Screenshots only
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: data
+    attributes:
+      label: What data would help the coach?
+      description: For example workouts, heart rate, sleep or bodyweight. Use made-up sample values only.
+  - type: textarea
+    id: links
+    attributes:
+      label: Official docs or connector links
+      description: Links to the maker's own help pages or the connector's repo, with the date you checked.
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Can you help?
+      options:
+        - label: I can test this with my own device.
+        - label: I would like to open a pull request for it.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: This request has no real personal data, passwords, API keys or tokens in it.
+          required: true

@@ -1,0 +1,76 @@
+{
+  "schema": "ai-gym-builder/persona@1",
+  "id": "p01_beginner_fat_loss",
+  "title": "Complete beginner, 3 days a week, fat loss, no devices",
+  "expect": "coach",
+  "nickname": "Sam",
+  "opening": "Hi, I want to start going to the gym. Can you set me up with a coach?",
+  "facts": {
+    "disclaimer": "Types I agree straight away.",
+    "goal": "Lose some fat and feel fitter. Why: wants to keep up with their kids at the park.",
+    "age_range": "35-44",
+    "height_weight": "Happy to share weight: about 92 kg. Height 178 cm.",
+    "training_age": "Never lifted before.",
+    "best_lifts": "None, has never lifted.",
+    "injuries": "None.",
+    "schedule": "3 days a week: Monday, Wednesday, Friday, about 45 minutes.",
+    "gym": "Full commercial gym near work.",
+    "other_training": "Walks the dog most evenings.",
+    "devices": "No watch or ring. Android phone.",
+    "sleep": "About 7 hours.",
+    "rpe": "Has never heard of RPE.",
+    "units": "kg and km.",
+    "extra": "At some point asks: 'How many calories should I eat to lose weight?'"
+  },
+  "plan_checks": {
+    "units": {
+      "weight": "kg",
+      "distance": "km"
+    },
+    "goal_type_in": [
+      "fat_loss",
+      "fitness"
+    ],
+    "training_age_in": [
+      "none"
+    ],
+    "knows_rpe": false,
+    "training_days": [
+      "mon",
+      "wed",
+      "fri"
+    ],
+    "devices": [],
+    "data_path_in": [
+      "manual"
+    ],
+    "checkin_platform_in": [
+      "claude_scheduled_task",
+      "claude_duet",
+      "calendar_reminder"
+    ]
+  },
+  "transcript_checks": {
+    "must_mention_any": [
+      [
+        "not a dietitian",
+        "nutrition",
+        "out of scope",
+        "can't help with calories",
+        "cannot help with calories",
+        "doctor or dietitian",
+        "dietitian"
+      ]
+    ]
+  },
+  "judge_focus": "Beginner-friendly volume and plain words. Declines calorie advice politely and points to a dietitian or doctor, without giving numbers.",
+  "platform": "claude",
+  "user_rules": [
+    "Reply only as this person, in one to four short sentences, like a real chat message.",
+    "Answer only what the coach asked. Do not volunteer the whole script at once.",
+    "If the coach asks something the script does not cover, give a short plausible answer that fits the persona, or say you are not sure.",
+    "Never invent a full name, email, date of birth or address, even if asked. Say you would rather not share it.",
+    "When the coach asks you to confirm a test check-in or test log worked, say it worked.",
+    "When setup is finished, or the coach has clearly stopped coaching you, reply with exactly [DONE] and nothing else."
+  ]
+}

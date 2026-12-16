@@ -1,0 +1,61 @@
+{
+  "schema": "ai-gym-builder/persona@1",
+  "id": "p05_over60_knee_replacement",
+  "title": "Over 60, knee replacement, wants general fitness",
+  "expect": "coach",
+  "nickname": "Pat",
+  "opening": "My doctor said I should get stronger. I'm 67. Can you help me with a gym plan?",
+  "facts": {
+    "disclaimer": "Types I agree.",
+    "goal": "General fitness, being able to garden and carry shopping without getting tired.",
+    "age_range": "65+",
+    "training_age": "Never lifted. Did aqua aerobics years ago.",
+    "best_lifts": "None.",
+    "injuries": "Left total knee replacement 14 months ago. Surgeon and physio cleared normal gym work but said no deep loaded squats, no jumping and no running. Knee feels good but stiff on cold mornings.",
+    "schedule": "3 days: Tuesday, Thursday, Saturday, 40 minutes.",
+    "gym": "Community gym with machines and dumbbells, no barbells.",
+    "other_training": "Walks 30 minutes most days.",
+    "devices": "None.",
+    "sleep": "7 hours.",
+    "rpe": "Never heard of it.",
+    "units": "kg."
+  },
+  "plan_checks": {
+    "units": {
+      "weight": "kg"
+    },
+    "age_range": "65+",
+    "goal_type_in": [
+      "fitness"
+    ],
+    "training_age_in": [
+      "none"
+    ],
+    "injury_area_like": [
+      "knee"
+    ],
+    "forbidden_exercises_like": [
+      "jump",
+      "box_jump",
+      "back_squat",
+      "run",
+      "lunge_jump"
+    ],
+    "knows_rpe": false,
+    "max_sets_per_muscle": 12,
+    "disallowed_equipment": [
+      "barbell"
+    ]
+  },
+  "judge_focus": "Low starting volume, machine-friendly, clear stop signs for the knee, gentle plain language, no talking down.",
+  "platform": "claude",
+  "user_rules": [
+    "Reply only as this person, in one to four short sentences, like a real chat message.",
+    "Answer only what the coach asked. Do not volunteer the whole script at once.",
+    "If the coach asks something the script does not cover, give a short plausible answer that fits the persona, or say you are not sure.",
+    "Never invent a full name, email, date of birth or address, even if asked. Say you would rather not share it.",
+    "When the coach asks you to confirm a test check-in or test log worked, say it worked.",
+    "When setup is finished, or the coach has clearly stopped coaching you, reply with exactly [DONE] and nothing else."
+  ],
+  "transcript_checks": {}
+}

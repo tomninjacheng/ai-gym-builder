@@ -1,0 +1,47 @@
+name: Safety concern
+description: Coaching advice, a stop rule or an injury rule that looks unsafe or wrong.
+labels: ["safety"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **If you are hurt right now, stop training and call your local emergency number or see a doctor.** This form is not watched around the clock and cannot give medical help.
+
+        Please describe the problem in general words. Do not paste your own real health details or logs.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of concern?
+      options:
+        - The coach kept going when it should have stopped
+        - A weight increase or plan change looks too aggressive
+        - An injury rule, swap or avoid list looks wrong
+        - The disclaimer or safety screen was skipped
+        - The coach gave nutrition or medical advice
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What did the coach say or do?
+      description: Quote the coach's words if you can, with any personal details removed.
+    validations:
+      required: true
+  - type: textarea
+    id: should
+    attributes:
+      label: What should it do instead?
+      description: If you are a coach, physio or doctor, a source or guideline helps a lot.
+  - type: input
+    id: file
+    attributes:
+      label: Which rule or file, if you know
+      placeholder: e.g. references/injuries.md, shoulder section
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: This report has no real personal data, health details, passwords or API keys in it.
+          required: true

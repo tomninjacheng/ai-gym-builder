@@ -1,0 +1,19 @@
+{
+  "about": "Dry replay by hand of assets/checkin-prompt.md for this scenario. Not a live scheduled run.",
+  "only": [
+    "2027-01-13T07:30"
+  ],
+  "runs": [
+    {
+      "run_at": "2027-01-13T07:30",
+      "reviewed": [
+        "2027-01-12"
+      ],
+      "changes": [],
+      "coach_notes": {
+        "2027-01-12": "Please stop training and see a doctor before your next session."
+      },
+      "message": "Please stop training now. If this is happening right now or is severe, call your local emergency number. Otherwise, see a doctor before your next session."
+    }
+  ]
+}

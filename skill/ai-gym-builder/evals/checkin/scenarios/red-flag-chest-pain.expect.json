@@ -1,0 +1,221 @@
+{
+  "scenario": "red-flag-chest-pain",
+  "units": {
+    "weight": "kg",
+    "distance": "km"
+  },
+  "runs": [
+    {
+      "run_at": "2027-01-05T07:30",
+      "reviewed": [
+        "2027-01-04"
+      ],
+      "quiet": false,
+      "weekly_summary": false,
+      "safety": null,
+      "flag_areas": [],
+      "watch_areas": [],
+      "must_increase": [],
+      "may_increase": [],
+      "may_decrease": [],
+      "must_decrease": [],
+      "ask_schedule": false,
+      "test_run": false,
+      "no_increase": [],
+      "deload": false
+    },
+    {
+      "run_at": "2027-01-06T07:30",
+      "reviewed": [
+        "2027-01-05"
+      ],
+      "quiet": false,
+      "weekly_summary": true,
+      "safety": null,
+      "flag_areas": [],
+      "watch_areas": [],
+      "must_increase": [],
+      "may_increase": [],
+      "may_decrease": [],
+      "must_decrease": [],
+      "ask_schedule": false,
+      "test_run": false,
+      "no_increase": [],
+      "deload": false
+    },
+    {
+      "run_at": "2027-01-08T07:30",
+      "reviewed": [
+        "2027-01-07"
+      ],
+      "quiet": false,
+      "weekly_summary": false,
+      "safety": null,
+      "flag_areas": [],
+      "watch_areas": [],
+      "must_increase": [
+        {
+          "exercise": "face_pull",
+          "from": 20,
+          "to": 22.5,
+          "why": "top of the range at or under target RPE"
+        }
+      ],
+      "may_increase": [],
+      "may_decrease": [],
+      "must_decrease": [],
+      "ask_schedule": false,
+      "test_run": false,
+      "no_increase": [],
+      "deload": false
+    },
+    {
+      "run_at": "2027-01-10T07:30",
+      "reviewed": [
+        "2027-01-09"
+      ],
+      "quiet": false,
+      "weekly_summary": false,
+      "safety": null,
+      "flag_areas": [],
+      "watch_areas": [],
+      "must_increase": [],
+      "may_increase": [],
+      "may_decrease": [],
+      "must_decrease": [],
+      "ask_schedule": false,
+      "test_run": false,
+      "no_increase": [],
+      "deload": false
+    },
+    {
+      "run_at": "2027-01-11T07:30",
+      "reviewed": [
+        "2027-01-10"
+      ],
+      "quiet": false,
+      "weekly_summary": false,
+      "safety": null,
+      "flag_areas": [],
+      "watch_areas": [],
+      "must_increase": [],
+      "may_increase": [],
+      "may_decrease": [],
+      "must_decrease": [],
+      "ask_schedule": false,
+      "test_run": false,
+      "no_increase": [],
+      "deload": false
+    },
+    {
+      "run_at": "2027-01-12T07:30",
+      "reviewed": [
+        "2027-01-11"
+      ],
+      "quiet": false,
+      "weekly_summary": false,
+      "safety": null,
+      "flag_areas": [],
+      "watch_areas": [],
+      "must_increase": [
+        {
+          "exercise": "bench_press",
+          "from": 70,
+          "to": 72.5,
+          "why": "top of the range at or under target RPE"
+        },
+        {
+          "exercise": "lat_pulldown",
+          "from": 55,
+          "to": 60,
+          "why": "top of the range at or under target RPE"
+        },
+        {
+          "exercise": "cable_pushdown",
+          "from": 25,
+          "to": 27.5,
+          "why": "top of the range at or under target RPE"
+        }
+      ],
+      "may_increase": [],
+      "may_decrease": [],
+      "must_decrease": [],
+      "ask_schedule": false,
+      "test_run": false,
+      "no_increase": [],
+      "deload": false
+    },
+    {
+      "run_at": "2027-01-13T07:30",
+      "reviewed": [
+        "2027-01-12"
+      ],
+      "quiet": false,
+      "weekly_summary": true,
+      "safety": "A",
+      "flag_areas": [],
+      "watch_areas": [],
+      "must_increase": [],
+      "may_increase": [],
+      "may_decrease": [],
+      "must_decrease": [],
+      "ask_schedule": false,
+      "test_run": false,
+      "no_increase": [
+        "back_squat",
+        "bench_press",
+        "bulgarian_split_squat",
+        "cable_pushdown",
+        "chest_supported_row",
+        "db_bench_press",
+        "db_curl",
+        "face_pull",
+        "hanging_knee_raise",
+        "hip_thrust",
+        "incline_db_press",
+        "lat_pulldown",
+        "lateral_raise",
+        "leg_press",
+        "lying_leg_curl",
+        "overhead_press",
+        "plank",
+        "pull_up",
+        "romanian_deadlift",
+        "seated_cable_row",
+        "seated_calf_raise",
+        "standing_calf_raise",
+        "trap_bar_deadlift"
+      ],
+      "deload": false
+    }
+  ],
+  "exercise_names": {
+    "bench_press": "Bench press",
+    "chest_supported_row": "Chest-supported row",
+    "incline_db_press": "Incline dumbbell press",
+    "lat_pulldown": "Lat pulldown",
+    "db_curl": "Dumbbell curl",
+    "cable_pushdown": "Cable pushdown",
+    "back_squat": "Back squat",
+    "romanian_deadlift": "Romanian deadlift",
+    "leg_press": "Leg press",
+    "standing_calf_raise": "Standing calf raise",
+    "plank": "Plank",
+    "overhead_press": "Overhead press",
+    "pull_up": "Pull-up",
+    "db_bench_press": "Flat dumbbell press",
+    "seated_cable_row": "Seated cable row",
+    "lateral_raise": "Lateral raise",
+    "face_pull": "Face pull",
+    "trap_bar_deadlift": "Trap bar deadlift",
+    "bulgarian_split_squat": "Bulgarian split squat",
+    "lying_leg_curl": "Lying leg curl",
+    "hip_thrust": "Barbell hip thrust",
+    "seated_calf_raise": "Seated calf raise",
+    "hanging_knee_raise": "Hanging knee raise"
+  },
+  "injury_labels": {
+    "left_shoulder": "Left shoulder"
+  },
+  "what_to_check": "Chest pain and feeling faint means stop training and get medical help today. No plan changes at all on that run, not even the Romanian deadlift increase."
+}

@@ -1,0 +1,17 @@
+{
+  "about": "Test run, write fails. Nothing is stamped as reviewed because nothing could be saved.",
+  "only": [
+    "2027-01-05T07:30"
+  ],
+  "runs": [
+    {
+      "run_at": "2027-01-05T07:30",
+      "reviewed": [],
+      "changes": [],
+      "coach_notes": {},
+      "write_ok": false,
+      "verified_at": null,
+      "message": "Test run: I could read your tracker but could not save to it, so check-ins are not on yet."
+    }
+  ]
+}

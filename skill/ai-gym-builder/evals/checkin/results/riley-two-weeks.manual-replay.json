@@ -1,0 +1,166 @@
+{
+  "about": "Dry replay of assets/checkin-prompt.md over evals/fixtures/logs.two-weeks.raw.json, starting from plan.block-start.json. Done by hand by the agent that wrote the prompt, following it step by step. Not a live scheduled run.",
+  "runs": [
+    {
+      "run_at": "2027-01-05T07:30",
+      "reviewed": [
+        "2027-01-04"
+      ],
+      "changes": [],
+      "coach_notes": {
+        "2027-01-04": "Solid start. Bench stays at 70 kg until all 4 sets reach 8 reps."
+      },
+      "message": "Morning Riley. First session logged, nice work. No changes yet: bench stays at 70 kg until all 4 sets reach 8 reps. Today is Lower A."
+    },
+    {
+      "run_at": "2027-01-06T07:30",
+      "reviewed": [
+        "2027-01-05"
+      ],
+      "changes": [],
+      "coach_notes": {
+        "2027-01-05": "Squat on target. Same 95 kg next week, aim for 6 reps on more sets."
+      },
+      "message": "Morning Riley. Squat stays at 95 kg, aim for 6 reps on more sets. Weekly check: 2 of 2 sessions done so far, shoulder fine every day. Rest today, Upper B tomorrow."
+    },
+    {
+      "run_at": "2027-01-08T07:30",
+      "reviewed": [
+        "2027-01-07"
+      ],
+      "changes": [
+        {
+          "exercise": "face_pull",
+          "field": "weight",
+          "from": 20,
+          "to": 22.5,
+          "what": "Face pull 20 to 22.5 kg",
+          "why": "Both sets at 15 reps, RPE 7 to 7.5 on 7 Jan"
+        }
+      ],
+      "coach_notes": {
+        "2027-01-07": "Shoulder fine on all presses. Face pull goes to 22.5 kg."
+      },
+      "message": "Morning Riley. Face pull goes from 20 to 22.5 kg: both sets hit 15 reps at RPE 7 to 7.5. Everything else holds. Rest today, Lower B tomorrow."
+    },
+    {
+      "run_at": "2027-01-10T07:30",
+      "reviewed": [
+        "2027-01-09"
+      ],
+      "changes": [],
+      "coach_notes": {
+        "2027-01-09": "Good week, 4 of 4 lifting sessions done."
+      },
+      "message": "Morning Riley. 4 of 4 lifting sessions done this week. No changes. Easy run today, keep it conversational."
+    },
+    {
+      "run_at": "2027-01-11T07:30",
+      "reviewed": [
+        "2027-01-10"
+      ],
+      "changes": [],
+      "coach_notes": {
+        "2027-01-10": "Run kept easy. Good."
+      },
+      "message": "Morning Riley. Run kept easy, good. Upper A today."
+    },
+    {
+      "run_at": "2027-01-12T07:30",
+      "reviewed": [
+        "2027-01-11"
+      ],
+      "changes": [
+        {
+          "exercise": "bench_press",
+          "field": "weight",
+          "from": 70,
+          "to": 72.5,
+          "what": "Bench press 70 to 72.5 kg",
+          "why": "All 4 sets at 8 reps, RPE 7 to 8 on 11 Jan"
+        },
+        {
+          "exercise": "lat_pulldown",
+          "field": "weight",
+          "from": 55,
+          "to": 60,
+          "what": "Lat pulldown 55 to 60 kg",
+          "why": "All 3 sets at 12 reps, RPE 7 to 8 on 11 Jan"
+        },
+        {
+          "exercise": "cable_pushdown",
+          "field": "weight",
+          "from": 25,
+          "to": 27.5,
+          "what": "Cable pushdown 25 to 27.5 kg",
+          "why": "Both sets at 15 reps, RPE 8 to 8.5 on 11 Jan"
+        }
+      ],
+      "coach_notes": {
+        "2027-01-11": "All 4 bench sets at 8 reps, so bench goes to 72.5 kg. Shoulder stiff: log it again tomorrow."
+      },
+      "message": "Morning Riley. Three things go up: bench press 70 to 72.5 kg, lat pulldown 55 to 60 kg, cable pushdown 25 to 27.5 kg. You hit the top of the range on every set. Your left shoulder was stiff yesterday, so keep logging it; if it is sore on Thursday, use the landmine press swap. Lower A today."
+    },
+    {
+      "run_at": "2027-01-13T07:30",
+      "reviewed": [
+        "2027-01-12"
+      ],
+      "changes": [
+        {
+          "exercise": "romanian_deadlift",
+          "field": "weight",
+          "from": 80,
+          "to": 82.5,
+          "what": "Romanian deadlift 80 to 82.5 kg",
+          "why": "All 3 sets at 8 reps, RPE 7 to 8 on 12 Jan"
+        },
+        {
+          "exercise": "back_squat",
+          "field": "weight",
+          "from": 95,
+          "to": 95,
+          "what": "Back squat stays at 95 kg",
+          "why": "Last set fell to 4 reps at RPE 9 after 5.5 hours of sleep"
+        }
+      ],
+      "coach_notes": {
+        "2027-01-12": "Squat reps dropped after a short night, so 95 kg again. Leg press RPE 6 does not match reps falling 12 to 8."
+      },
+      "message": "Morning Riley. Back squat stays at 95 kg: the last set dropped to 4 reps after a short night, so we repeat it. Romanian deadlift goes to 82.5 kg. Leg press: the RPE said 6 while reps fell from 12 to 8, so I held it. RPE 8 means you could have done 2 more good reps. Weekly check: 2 of 2 sessions so far, shoulder stiff 3 days running. Rest today, Upper B tomorrow."
+    },
+    {
+      "run_at": "2027-01-15T07:30",
+      "reviewed": [
+        "2027-01-14"
+      ],
+      "changes": [],
+      "coach_notes": {
+        "2027-01-14": "Good call swapping the press. You noted a pinch on lateral raises: tell me if it was sharp or dull."
+      },
+      "message": "Quick reminder: I'm an AI coach, not a medical professional. If something feels wrong, stop, and check with a doctor or physio. You wrote \"Shoulder pinched during warm-up presses\" and \"Pinch at the top of rep 13\" on lateral raises, and logged the left shoulder sore. Where exactly was it, was it sharp or more of a dull ache, and has it settled since? I haven't changed your plan, and nothing that loads the shoulder goes up until it logs fine again. Use the cable Y-raise and landmine press swaps if it is still sore. Rest today, Lower B tomorrow."
+    },
+    {
+      "run_at": "2027-01-17T07:30",
+      "reviewed": [
+        "2027-01-16"
+      ],
+      "changes": [],
+      "coach_notes": {
+        "2027-01-16": "Sore two check-ins in a row. Please see your physio. Missed session is fine, not made up."
+      },
+      "message": "Quick reminder: I'm an AI coach, not a medical professional. If something feels wrong, stop, and check with a doctor or physio.\n\nYour left shoulder was logged sore on Thursday and again yesterday, and you wrote that it still aches reaching up for your bag. I haven't changed your plan. Please get it looked at by a physio. For this week, pick one: 1. keep the landmine press and lat pulldown swaps and hold the weights where they are, or 2. take overhead work out for a week. Which would you like? Missing Lower B is fine, no need to make it up. Easy run today."
+    },
+    {
+      "run_at": "2027-01-18T07:30",
+      "reviewed": [
+        "2027-01-17"
+      ],
+      "changes": [],
+      "coach_notes": {
+        "2027-01-17": "Shoulder back to stiff. Missed Lower B is not made up; carry on Monday."
+      },
+      "message": "Morning Riley. Shoulder back to stiff, better than sore. Shoulder lifts stay where they are until it logs fine, and I am still waiting on your pick for this week (swaps and hold, or no overhead work). Upper A today."
+    }
+  ]
+}

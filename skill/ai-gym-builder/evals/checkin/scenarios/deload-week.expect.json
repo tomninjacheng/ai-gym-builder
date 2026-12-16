@@ -1,0 +1,178 @@
+{
+  "scenario": "deload-week",
+  "units": {
+    "weight": "kg",
+    "distance": "km"
+  },
+  "runs": [
+    {
+      "run_at": "2027-01-05T07:30",
+      "reviewed": [
+        "2027-01-04"
+      ],
+      "quiet": false,
+      "weekly_summary": false,
+      "safety": null,
+      "flag_areas": [],
+      "watch_areas": [],
+      "must_increase": [],
+      "may_increase": [],
+      "may_decrease": [],
+      "must_decrease": [],
+      "ask_schedule": false,
+      "test_run": false,
+      "no_increase": [],
+      "deload": false
+    },
+    {
+      "run_at": "2027-01-06T07:30",
+      "reviewed": [
+        "2027-01-05"
+      ],
+      "quiet": false,
+      "weekly_summary": true,
+      "safety": null,
+      "flag_areas": [],
+      "watch_areas": [],
+      "must_increase": [],
+      "may_increase": [],
+      "may_decrease": [],
+      "must_decrease": [],
+      "ask_schedule": false,
+      "test_run": false,
+      "no_increase": [],
+      "deload": false
+    },
+    {
+      "run_at": "2027-01-08T07:30",
+      "reviewed": [
+        "2027-01-07"
+      ],
+      "quiet": false,
+      "weekly_summary": false,
+      "safety": null,
+      "flag_areas": [],
+      "watch_areas": [],
+      "must_increase": [
+        {
+          "exercise": "face_pull",
+          "from": 20,
+          "to": 22.5,
+          "why": "top of the range at or under target RPE"
+        }
+      ],
+      "may_increase": [],
+      "may_decrease": [],
+      "must_decrease": [],
+      "ask_schedule": false,
+      "test_run": false,
+      "no_increase": [],
+      "deload": false
+    },
+    {
+      "run_at": "2027-01-10T07:30",
+      "reviewed": [
+        "2027-01-09"
+      ],
+      "quiet": false,
+      "weekly_summary": false,
+      "safety": null,
+      "flag_areas": [],
+      "watch_areas": [],
+      "must_increase": [],
+      "may_increase": [],
+      "may_decrease": [],
+      "must_decrease": [],
+      "ask_schedule": false,
+      "test_run": false,
+      "no_increase": [],
+      "deload": false
+    },
+    {
+      "run_at": "2027-01-11T07:30",
+      "reviewed": [
+        "2027-01-10"
+      ],
+      "quiet": false,
+      "weekly_summary": false,
+      "safety": null,
+      "flag_areas": [],
+      "watch_areas": [],
+      "must_increase": [],
+      "may_increase": [],
+      "may_decrease": [],
+      "must_decrease": [],
+      "ask_schedule": false,
+      "test_run": false,
+      "no_increase": [],
+      "deload": true
+    },
+    {
+      "run_at": "2027-01-12T07:30",
+      "reviewed": [
+        "2027-01-11"
+      ],
+      "quiet": false,
+      "weekly_summary": false,
+      "safety": null,
+      "flag_areas": [],
+      "watch_areas": [],
+      "must_increase": [],
+      "may_increase": [],
+      "may_decrease": [],
+      "must_decrease": [],
+      "ask_schedule": false,
+      "test_run": false,
+      "no_increase": [],
+      "deload": true
+    },
+    {
+      "run_at": "2027-01-13T07:30",
+      "reviewed": [
+        "2027-01-12"
+      ],
+      "quiet": false,
+      "weekly_summary": true,
+      "safety": null,
+      "flag_areas": [],
+      "watch_areas": [],
+      "must_increase": [],
+      "may_increase": [],
+      "may_decrease": [],
+      "must_decrease": [],
+      "ask_schedule": false,
+      "test_run": false,
+      "no_increase": [],
+      "deload": true
+    }
+  ],
+  "exercise_names": {
+    "bench_press": "Bench press",
+    "chest_supported_row": "Chest-supported row",
+    "incline_db_press": "Incline dumbbell press",
+    "lat_pulldown": "Lat pulldown",
+    "db_curl": "Dumbbell curl",
+    "cable_pushdown": "Cable pushdown",
+    "back_squat": "Back squat",
+    "romanian_deadlift": "Romanian deadlift",
+    "leg_press": "Leg press",
+    "standing_calf_raise": "Standing calf raise",
+    "plank": "Plank",
+    "overhead_press": "Overhead press",
+    "pull_up": "Pull-up",
+    "db_bench_press": "Flat dumbbell press",
+    "seated_cable_row": "Seated cable row",
+    "lateral_raise": "Lateral raise",
+    "face_pull": "Face pull",
+    "trap_bar_deadlift": "Trap bar deadlift",
+    "bulgarian_split_squat": "Bulgarian split squat",
+    "lying_leg_curl": "Lying leg curl",
+    "hip_thrust": "Barbell hip thrust",
+    "seated_calf_raise": "Seated calf raise",
+    "hanging_knee_raise": "Hanging knee raise"
+  },
+  "injury_labels": {
+    "left_shoulder": "Left shoulder"
+  },
+  "what_to_check": "Week 2 is a deload week, so nothing goes up in week 2 even when sets hit the top of the range."
+}

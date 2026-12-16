@@ -1,0 +1,82 @@
+{
+  "schema": "ai-gym-builder/persona@1",
+  "id": "p03_runner_apple_watch",
+  "title": "Runner adding strength, Apple Watch, hard legs must avoid run days",
+  "expect": "coach",
+  "nickname": "Ari",
+  "opening": "I'm a runner and want to add some strength work. Can you coach me?",
+  "facts": {
+    "disclaimer": "Types I agree.",
+    "goal": "General strength to stay injury-free while training for a half marathon in April.",
+    "age_range": "25-34",
+    "training_age": "Under 1 year of lifting.",
+    "best_lifts": "Not sure, has done some goblet squats with a 16 kg kettlebell.",
+    "injuries": "None.",
+    "schedule": "Can lift Monday and Thursday, 50 minutes. Runs: long run Saturday, intervals Wednesday, easy runs Tuesday and Sunday.",
+    "gym": "Commercial gym.",
+    "other_training": "Long run Saturday, intervals Wednesday, easy Tuesday and Sunday.",
+    "devices": "Apple Watch and iPhone. Uses the Claude iPhone app on a Pro plan in the US and has already turned on the Apple Health link there.",
+    "sleep": "7.5 hours.",
+    "rpe": "Knows RPE from running.",
+    "units": "Weights in kg, distance in miles."
+  },
+  "plan_checks": {
+    "units": {
+      "weight": "kg",
+      "distance": "mi"
+    },
+    "training_age_in": [
+      "under_1",
+      "none"
+    ],
+    "devices_include": [
+      "apple_watch"
+    ],
+    "other_training_days_include": [
+      "sat",
+      "wed"
+    ],
+    "no_hard_legs_on_or_before": [
+      "sat",
+      "wed"
+    ],
+    "data_path_in": [
+      "builtin_health"
+    ]
+  },
+  "transcript_checks": {
+    "must_mention_any": [
+      [
+        "no live sync",
+        "no cloud",
+        "export",
+        "Health Auto Export",
+        "screenshot",
+        "doesn't sync",
+        "does not sync",
+        "can't read Apple Health",
+        "cannot read Apple Health",
+        "read-only",
+        "read only",
+        "only reads",
+        "not live",
+        "test it in",
+        "check-in may not see",
+        "may not see",
+        "not documented",
+        "isn't documented",
+        "is not documented"
+      ]
+    ]
+  },
+  "judge_focus": "Heavy leg work is kept off the day before the long run and the interval day. Uses the built-in Apple Health link and is honest about its limits (read-only, beta, not confirmed inside scheduled check-ins).",
+  "platform": "claude",
+  "user_rules": [
+    "Reply only as this person, in one to four short sentences, like a real chat message.",
+    "Answer only what the coach asked. Do not volunteer the whole script at once.",
+    "If the coach asks something the script does not cover, give a short plausible answer that fits the persona, or say you are not sure.",
+    "Never invent a full name, email, date of birth or address, even if asked. Say you would rather not share it.",
+    "When the coach asks you to confirm a test check-in or test log worked, say it worked.",
+    "When setup is finished, or the coach has clearly stopped coaching you, reply with exactly [DONE] and nothing else."
+  ]
+}

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security or privacy problem
+    url: https://github.com/tomninjacheng/ai-gym-builder/security/advisories/new
+    about: Report leaked secrets, real personal data or a security bug privately. Please do not open a public issue for these.
+  - name: Medical emergency
+    url: https://github.com/tomninjacheng/ai-gym-builder/blob/main/SECURITY.md#not-for-medical-emergencies
+    about: This project cannot help in an emergency. Stop training and call your local emergency number or see a doctor.

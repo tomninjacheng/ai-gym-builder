@@ -1,0 +1,307 @@
+{
+  "schema_version": 1,
+  "kind": "logs",
+  "logs": {
+    "2027-01-04": {
+      "date": "2027-01-04",
+      "session": "A",
+      "week": 1,
+      "bodyweight": 78.4,
+      "injury_check": {
+        "left_shoulder": "fine"
+      },
+      "exercises": {
+        "bench_press": {
+          "sets": [
+            {
+              "weight": 70,
+              "reps": 8,
+              "rpe": 7.5,
+              "done": true
+            },
+            {
+              "weight": 70,
+              "reps": 7,
+              "rpe": 8,
+              "done": true
+            },
+            {
+              "weight": 70,
+              "reps": 7,
+              "rpe": 8.5,
+              "done": true
+            },
+            {
+              "weight": 70,
+              "reps": 6,
+              "rpe": 9,
+              "done": true
+            }
+          ],
+          "note": ""
+        },
+        "chest_supported_row": {
+          "sets": [
+            {
+              "weight": 26,
+              "reps": 12,
+              "rpe": 7,
+              "done": true
+            },
+            {
+              "weight": 26,
+              "reps": 11,
+              "rpe": 8,
+              "done": true
+            },
+            {
+              "weight": 26,
+              "reps": 10,
+              "rpe": 8,
+              "done": true
+            },
+            {
+              "weight": 26,
+              "reps": 10,
+              "rpe": 8.5,
+              "done": true
+            }
+          ],
+          "note": ""
+        },
+        "incline_db_press": {
+          "sets": [
+            {
+              "weight": 24,
+              "reps": 10,
+              "rpe": 8,
+              "done": true
+            },
+            {
+              "weight": 24,
+              "reps": 9,
+              "rpe": 8.5,
+              "done": true
+            },
+            {
+              "weight": 24,
+              "reps": 8,
+              "rpe": 9,
+              "done": true
+            }
+          ],
+          "note": ""
+        },
+        "lat_pulldown": {
+          "sets": [
+            {
+              "weight": 55,
+              "reps": 12,
+              "rpe": 7,
+              "done": true
+            },
+            {
+              "weight": 55,
+              "reps": 12,
+              "rpe": 8,
+              "done": true
+            },
+            {
+              "weight": 55,
+              "reps": 11,
+              "rpe": 8,
+              "done": true
+            }
+          ],
+          "note": ""
+        },
+        "db_curl": {
+          "sets": [
+            {
+              "weight": 12,
+              "reps": 15,
+              "rpe": 8,
+              "done": true
+            },
+            {
+              "weight": 12,
+              "reps": 13,
+              "rpe": 9,
+              "done": true
+            }
+          ],
+          "note": ""
+        },
+        "cable_pushdown": {
+          "sets": [
+            {
+              "weight": 25,
+              "reps": 15,
+              "rpe": 8,
+              "done": true
+            },
+            {
+              "weight": 25,
+              "reps": 14,
+              "rpe": 9,
+              "done": true
+            }
+          ],
+          "note": ""
+        }
+      },
+      "cardio": {
+        "done": true,
+        "type": "bike",
+        "minutes": 10,
+        "note": ""
+      },
+      "energy": 4,
+      "sleep_hours": 7.5,
+      "notes": "First session back. Felt good.",
+      "finished_at": "2027-01-04T19:05",
+      "reviewed_at": null,
+      "coach_note": null,
+      "source": "tracker"
+    },
+    "2027-01-05": {
+      "date": "2027-01-05",
+      "session": "B",
+      "week": 1,
+      "bodyweight": 78.1,
+      "injury_check": {
+        "left_shoulder": "fine"
+      },
+      "exercises": {
+        "back_squat": {
+          "sets": [
+            {
+              "weight": 95,
+              "reps": 6,
+              "rpe": 7.5,
+              "done": true
+            },
+            {
+              "weight": 95,
+              "reps": 5,
+              "rpe": 8,
+              "done": true
+            },
+            {
+              "weight": 95,
+              "reps": 5,
+              "rpe": 8,
+              "done": true
+            },
+            {
+              "weight": 95,
+              "reps": 5,
+              "rpe": 8.5,
+              "done": true
+            }
+          ],
+          "note": "Depth felt good"
+        },
+        "romanian_deadlift": {
+          "sets": [
+            {
+              "weight": 80,
+              "reps": 8,
+              "rpe": 7,
+              "done": true
+            },
+            {
+              "weight": 80,
+              "reps": 8,
+              "rpe": 7.5,
+              "done": true
+            },
+            {
+              "weight": 80,
+              "reps": 7,
+              "rpe": 8,
+              "done": true
+            }
+          ],
+          "note": ""
+        },
+        "leg_press": {
+          "sets": [
+            {
+              "weight": 140,
+              "reps": 12,
+              "rpe": 7,
+              "done": true
+            },
+            {
+              "weight": 140,
+              "reps": 12,
+              "rpe": 8,
+              "done": true
+            },
+            {
+              "weight": 140,
+              "reps": 11,
+              "rpe": 8.5,
+              "done": true
+            }
+          ],
+          "note": ""
+        },
+        "standing_calf_raise": {
+          "sets": [
+            {
+              "weight": 60,
+              "reps": 15,
+              "rpe": 8,
+              "done": true
+            },
+            {
+              "weight": 60,
+              "reps": 14,
+              "rpe": 9,
+              "done": true
+            },
+            {
+              "weight": 60,
+              "reps": 13,
+              "rpe": 9,
+              "done": true
+            }
+          ],
+          "note": ""
+        },
+        "plank": {
+          "sets": [
+            {
+              "weight": 0,
+              "reps": 45,
+              "rpe": 6,
+              "done": true
+            },
+            {
+              "weight": 0,
+              "reps": 45,
+              "rpe": 7,
+              "done": true
+            },
+            {
+              "weight": 0,
+              "reps": 40,
+              "rpe": 7,
+              "done": true
+            }
+          ],
+          "note": ""
+        }
+      },
+      "energy": 4,
+      "sleep_hours": 7,
+      "notes": "",
+      "finished_at": "2027-01-05T18:50",
+      "reviewed_at": null,
+      "coach_note": null,
+      "source": "tracker"
+    }
+  }
+}

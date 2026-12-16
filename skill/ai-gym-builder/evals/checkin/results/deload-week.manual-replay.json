@@ -1,0 +1,31 @@
+{
+  "about": "Dry replay by hand of assets/checkin-prompt.md for this scenario. Not a live scheduled run.",
+  "only": [
+    "2027-01-12T07:30",
+    "2027-01-13T07:30"
+  ],
+  "runs": [
+    {
+      "run_at": "2027-01-12T07:30",
+      "reviewed": [
+        "2027-01-11"
+      ],
+      "changes": [],
+      "coach_notes": {
+        "2027-01-11": "All 4 bench sets at 8 reps. Deload week, so it goes up next week."
+      },
+      "message": "Morning Riley. This is a deload week: fewer sets and easier effort, so nothing goes up. Bench hit 8 reps on every set, so it goes up next week. Lower A today."
+    },
+    {
+      "run_at": "2027-01-13T07:30",
+      "reviewed": [
+        "2027-01-12"
+      ],
+      "changes": [],
+      "coach_notes": {
+        "2027-01-12": "Deload week, holding everything. Rate leg press RPE honestly next time."
+      },
+      "message": "Morning Riley. Deload week, so everything holds. Leg press RPE said 6 while reps fell from 12 to 8. RPE 8 means you could have done 2 more good reps. Weekly check: shoulder stiff 3 days running, keep logging it. Rest today, Upper B tomorrow."
+    }
+  ]
+}

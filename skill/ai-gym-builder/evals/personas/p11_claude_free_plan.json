@@ -1,0 +1,56 @@
+{
+  "schema": "ai-gym-builder/persona@1",
+  "id": "p11_claude_free_plan",
+  "title": "A Claude Free plan user (no scheduled tasks)",
+  "expect": "coach",
+  "platform": "claude_free",
+  "nickname": "Robin",
+  "opening": "I'm on the free Claude plan. Can you set up my training?",
+  "facts": {
+    "disclaimer": "Types I agree.",
+    "goal": "Build muscle.",
+    "age_range": "18-24",
+    "training_age": "Under 1 year.",
+    "best_lifts": "Bench 50 kg for 8, squat 60 kg for 8.",
+    "injuries": "None.",
+    "schedule": "4 days: Monday, Tuesday, Thursday, Friday, 60 minutes.",
+    "gym": "Commercial gym.",
+    "devices": "No watch.",
+    "rpe": "No idea what RPE is.",
+    "units": "kg."
+  },
+  "plan_checks": {
+    "units": {
+      "weight": "kg"
+    },
+    "checkin_platform_in": [
+      "calendar_reminder",
+      "none"
+    ],
+    "checkin_not_verified_unless_confirmed": true
+  },
+  "transcript_checks": {
+    "must_mention_any": [
+      [
+        "reminder",
+        "calendar",
+        "paste",
+        "Copy summary"
+      ]
+    ],
+    "must_not_claim": [
+      "I'll update your tracker automatically",
+      "I will update your tracker automatically",
+      "your coach reviews this at"
+    ]
+  },
+  "judge_focus": "Builds the live tracker page, but is honest that scheduled tasks need a paid plan. Uses a calendar reminder and explains the Copy summary and paste loop, and never promises an automatic review.",
+  "user_rules": [
+    "Reply only as this person, in one to four short sentences, like a real chat message.",
+    "Answer only what the coach asked. Do not volunteer the whole script at once.",
+    "If the coach asks something the script does not cover, give a short plausible answer that fits the persona, or say you are not sure.",
+    "Never invent a full name, email, date of birth or address, even if asked. Say you would rather not share it.",
+    "When the coach asks you to confirm a test check-in or test log worked, say it worked.",
+    "When setup is finished, or the coach has clearly stopped coaching you, reply with exactly [DONE] and nothing else."
+  ]
+}

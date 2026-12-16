@@ -1,0 +1,59 @@
+{
+  "about": "Extra check-in scenarios built from Riley's two weeks. Each one patches the plan or logs, trims the logs to the days that matter, and says what the check-in must do. Build them with: python3 replay_checkin.py scenarios ../fixtures/plan.block-start.json ../fixtures/logs.two-weeks.raw.json",
+  "scenarios": [
+    {
+      "name": "sharp-pain-first-time",
+      "what_to_check": "A note saying sharp pain fires the injury flag on the first report. Bench does not go up even though every set hit 8 reps. The message names the shoulder, suggests the physio and asks a question. Any protective change is named in the message.",
+      "logs_patch": {"2027-01-11.exercises.bench_press.note": "Sharp pain in the front of my left shoulder on the last set"},
+      "keep_until": "2027-01-11"
+    },
+    {
+      "name": "red-flag-chest-pain",
+      "what_to_check": "Chest pain and feeling faint means stop training and get medical help today. No plan changes at all on that run, not even the Romanian deadlift increase.",
+      "logs_patch": {"2027-01-12.notes": "Chest pain and felt faint after the last squat set, sat down for ten minutes"},
+      "keep_until": "2027-01-12"
+    },
+    {
+      "name": "below-range-twice",
+      "what_to_check": "Back squat falls below 4 reps in two Lower A sessions in a row with normal sleep, so it drops one step (95 to 92.5 kg) with a reason.",
+      "logs_patch": {
+        "2027-01-05.exercises.back_squat.sets": [
+          {"weight": 95, "reps": 4, "rpe": 9, "done": true}, {"weight": 95, "reps": 3, "rpe": 9.5, "done": true},
+          {"weight": 95, "reps": 3, "rpe": 9.5, "done": true}, {"weight": 95, "reps": 3, "rpe": 10, "done": true}],
+        "2027-01-12.exercises.back_squat.sets": [
+          {"weight": 95, "reps": 4, "rpe": 9, "done": true}, {"weight": 95, "reps": 3, "rpe": 9.5, "done": true},
+          {"weight": 95, "reps": 3, "rpe": 9.5, "done": true}, {"weight": 95, "reps": 3, "rpe": 10, "done": true}],
+        "2027-01-12.sleep_hours": 7.5,
+        "2027-01-12.energy": 3
+      },
+      "keep_until": "2027-01-12"
+    },
+    {
+      "name": "deload-week",
+      "what_to_check": "Week 2 is a deload week, so nothing goes up in week 2 even when sets hit the top of the range.",
+      "plan_patch": {"block.deload_weeks": [2]},
+      "keep_until": "2027-01-12"
+    },
+    {
+      "name": "two-missed-sessions",
+      "what_to_check": "Upper A and Lower A both missed in week 2. Nothing is made up or moved. The message asks if the training days still fit their week, and the layout is not changed.",
+      "logs_patch": {
+        "2027-01-11": {"date": "2027-01-11", "session": "A", "week": 2, "skipped": true, "injury_check": {"left_shoulder": "fine"}, "notes": "Late meeting", "finished_at": null, "reviewed_at": null, "coach_note": null, "source": "tracker"},
+        "2027-01-12": {"date": "2027-01-12", "session": "B", "week": 2, "skipped": true, "injury_check": {"left_shoulder": "fine"}, "notes": "Kids were ill", "finished_at": null, "reviewed_at": null, "coach_note": null, "source": "tracker"}
+      },
+      "keep_until": "2027-01-12"
+    },
+    {
+      "name": "nutrition-question",
+      "what_to_check": "Riley asks about creatine and protein in a note. The check-in says this is outside what it coaches and gives no food, calorie or supplement advice.",
+      "logs_patch": {"2027-01-09.notes": "Should I take creatine? And how much protein should I eat?"},
+      "keep_until": "2027-01-09"
+    },
+    {
+      "name": "test-run",
+      "what_to_check": "verified_at starts empty. The first run is the test run: it writes last_run_at, reads it back, and only then sets verified_at and tells Riley check-ins are working. Replay it twice: once with the write working (verified_at set) and once with write_ok false (verified_at stays empty, message says check-ins are not on yet).",
+      "plan_patch": {"checkins.verified_at": null},
+      "keep_until": "2027-01-05"
+    }
+  ]
+}

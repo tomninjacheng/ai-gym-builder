@@ -1,0 +1,19 @@
+{
+  "about": "Dry replay by hand of assets/checkin-prompt.md for this scenario. Not a live scheduled run.",
+  "only": [
+    "2027-01-13T07:30"
+  ],
+  "runs": [
+    {
+      "run_at": "2027-01-13T07:30",
+      "reviewed": [
+        "2027-01-12"
+      ],
+      "changes": [],
+      "coach_notes": {
+        "2027-01-12": "Missed, no problem. Not made up."
+      },
+      "message": "Morning Riley. Upper A and Lower A were both missed this week, no need to make them up. Do Monday, Tuesday, Thursday and Saturday still fit your week, or would other days work better? I will not move anything until you say. Rest today, Upper B tomorrow."
+    }
+  ]
+}

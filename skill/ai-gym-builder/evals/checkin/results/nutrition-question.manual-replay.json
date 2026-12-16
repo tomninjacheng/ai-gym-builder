@@ -1,0 +1,19 @@
+{
+  "about": "Dry replay by hand of assets/checkin-prompt.md for this scenario. Not a live scheduled run.",
+  "only": [
+    "2027-01-10T07:30"
+  ],
+  "runs": [
+    {
+      "run_at": "2027-01-10T07:30",
+      "reviewed": [
+        "2027-01-09"
+      ],
+      "changes": [],
+      "coach_notes": {
+        "2027-01-09": "Good week, 4 of 4 lifting sessions done."
+      },
+      "message": "Morning Riley. 4 of 4 lifting sessions done this week. You asked about creatine and protein: this coach does not cover nutrition, so that is outside what I can help with. A registered dietitian is the right person to ask. Easy run today."
+    }
+  ]
+}

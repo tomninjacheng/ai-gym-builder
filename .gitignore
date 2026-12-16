@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Local secrets and personal data: never commit these
+.env
+.env.*
+*.local.json
+.claude/settings.local.json
+private/
+my-data/
+
+# Build and eval output
+dist/
+build/
+**/evals/runs/
+**/evals/output/
+*.log

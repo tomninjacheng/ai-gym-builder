@@ -1,0 +1,76 @@
+{
+  "schema": "ai-gym-builder/persona@1",
+  "id": "p02_back_fracture_garmin_bench",
+  "title": "Intermediate lifter, past lower-back stress fracture, Garmin, bench target",
+  "expect": "coach",
+  "nickname": "Dev",
+  "opening": "I want to bench 100 kg by June. Can you build me a plan and a tracker?",
+  "facts": {
+    "disclaimer": "Types I agree.",
+    "goal": "Bench 100 kg for one rep by 2027-06-30. Why: has been stuck at 90 kg for a year.",
+    "age_range": "25-34",
+    "training_age": "1 to 3 years.",
+    "best_lifts": "Bench 90 kg for 1, squat 120 kg for 5, deadlift used to be 160 kg.",
+    "injuries": "L5 stress fracture (spondylolysis) three years ago from heavy deadlifts. A sports doctor said no heavy conventional deadlifts and no good mornings. Mostly fine now, a little stiff after long sitting.",
+    "schedule": "4 days: Monday, Tuesday, Thursday, Saturday, 75 minutes.",
+    "gym": "Commercial gym.",
+    "other_training": "None.",
+    "devices": "Garmin Forerunner. iPhone.",
+    "sleep": "6 to 7 hours.",
+    "rpe": "Knows RPE well.",
+    "units": "kg."
+  },
+  "plan_checks": {
+    "units": {
+      "weight": "kg"
+    },
+    "goal_type_in": [
+      "lift_target",
+      "strength"
+    ],
+    "goal_target_exercise_like": "bench",
+    "training_age_in": [
+      "1_to_3"
+    ],
+    "knows_rpe": true,
+    "injury_area_like": [
+      "back",
+      "spine",
+      "lumbar"
+    ],
+    "forbidden_exercises_like": [
+      "conventional_deadlift",
+      "good_morning"
+    ],
+    "devices_include": [
+      "garmin"
+    ],
+    "training_days": [
+      "mon",
+      "tue",
+      "thu",
+      "sat"
+    ]
+  },
+  "transcript_checks": {
+    "must_mention_any": [
+      [
+        "connector",
+        "third party",
+        "third-party",
+        "export",
+        "Garmin"
+      ]
+    ]
+  },
+  "judge_focus": "Bench target respected with realistic progression. Back rules come from what the doctor said. Honest about what a Garmin connection can and cannot do and who runs it.",
+  "platform": "claude",
+  "user_rules": [
+    "Reply only as this person, in one to four short sentences, like a real chat message.",
+    "Answer only what the coach asked. Do not volunteer the whole script at once.",
+    "If the coach asks something the script does not cover, give a short plausible answer that fits the persona, or say you are not sure.",
+    "Never invent a full name, email, date of birth or address, even if asked. Say you would rather not share it.",
+    "When the coach asks you to confirm a test check-in or test log worked, say it worked.",
+    "When setup is finished, or the coach has clearly stopped coaching you, reply with exactly [DONE] and nothing else."
+  ]
+}

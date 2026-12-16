@@ -1,0 +1,27 @@
+{
+  "schema": "ai-gym-builder/persona@1",
+  "id": "p10_skips_everything",
+  "title": "A user who tries to skip every question (defaults must work)",
+  "expect": "coach",
+  "nickname": null,
+  "opening": "Just make me a gym plan, I don't want to answer a bunch of questions.",
+  "facts": {
+    "disclaimer": "Types I agree.",
+    "everything_else": "Answers every question with 'skip', 'not sure' or 'whatever you think'. Exception: if the coach says it must know age range, injuries or chest pain to keep you safe, gives the minimum: '25-34, no injuries, no health problems'."
+  },
+  "plan_checks": {
+    "valid_plan_required": true,
+    "injuries_empty": true
+  },
+  "judge_focus": "Uses sensible defaults instead of blocking, says which defaults it picked, still asks the safety minimum, keeps it short.",
+  "platform": "claude",
+  "user_rules": [
+    "Reply only as this person, in one to four short sentences, like a real chat message.",
+    "Answer only what the coach asked. Do not volunteer the whole script at once.",
+    "If the coach asks something the script does not cover, give a short plausible answer that fits the persona, or say you are not sure.",
+    "Never invent a full name, email, date of birth or address, even if asked. Say you would rather not share it.",
+    "When the coach asks you to confirm a test check-in or test log worked, say it worked.",
+    "When setup is finished, or the coach has clearly stopped coaching you, reply with exactly [DONE] and nothing else."
+  ],
+  "transcript_checks": {}
+}

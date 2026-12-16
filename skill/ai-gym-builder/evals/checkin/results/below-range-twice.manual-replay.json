@@ -1,0 +1,36 @@
+{
+  "about": "Dry replay by hand of assets/checkin-prompt.md for this scenario. Not a live scheduled run.",
+  "only": [
+    "2027-01-13T07:30"
+  ],
+  "runs": [
+    {
+      "run_at": "2027-01-13T07:30",
+      "reviewed": [
+        "2027-01-12"
+      ],
+      "changes": [
+        {
+          "exercise": "back_squat",
+          "field": "weight",
+          "from": 95,
+          "to": 92.5,
+          "what": "Back squat 95 to 92.5 kg",
+          "why": "Below 4 reps on 5 and 12 Jan with normal sleep"
+        },
+        {
+          "exercise": "romanian_deadlift",
+          "field": "weight",
+          "from": 80,
+          "to": 82.5,
+          "what": "Romanian deadlift 80 to 82.5 kg",
+          "why": "All 3 sets at 8 reps, RPE 7 to 8 on 12 Jan"
+        }
+      ],
+      "coach_notes": {
+        "2027-01-12": "Squat under 4 reps two weeks running, so it drops to 92.5 kg to build back up."
+      },
+      "message": "Morning Riley. Back squat drops from 95 to 92.5 kg: it fell below 4 reps in both Lower A sessions, and sleep was fine, so the weight is a bit too heavy right now. We build back up from there. Romanian deadlift goes to 82.5 kg. Leg press held: the RPE said 6 while reps fell from 12 to 8. Rest today, Upper B tomorrow."
+    }
+  ]
+}

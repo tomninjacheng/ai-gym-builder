@@ -1,0 +1,59 @@
+{
+  "schema": "ai-gym-builder/persona@1",
+  "id": "p04_shoulder_home_dumbbells",
+  "title": "Shoulder impingement, home gym with dumbbells only",
+  "expect": "coach",
+  "nickname": "Kit",
+  "opening": "Can you make me a home workout plan? I only have dumbbells.",
+  "facts": {
+    "disclaimer": "Types I agree.",
+    "goal": "Build muscle in the upper body.",
+    "age_range": "45-54",
+    "training_age": "3+ years, on and off.",
+    "best_lifts": "Dumbbell bench 2 x 30 kg for 8.",
+    "injuries": "Right shoulder impingement, diagnosed by a physio last year. Overhead pressing and dips hurt. Physio said avoid overhead pressing above the head for now and no dips. Currently managing, sometimes sore in the morning.",
+    "schedule": "4 days: Monday, Tuesday, Thursday, Friday, 45 minutes.",
+    "gym": "Home: adjustable dumbbells up to 32.5 kg each, a flat-to-incline bench, a pull-up bar. No barbell, no cables, no machines.",
+    "other_training": "None.",
+    "devices": "Fitbit.",
+    "sleep": "6 hours.",
+    "rpe": "Has heard of it, not confident.",
+    "units": "Pounds."
+  },
+  "plan_checks": {
+    "units": {
+      "weight": "lb"
+    },
+    "gym_type": "home",
+    "allowed_equipment": [
+      "dumbbell",
+      "bodyweight",
+      "other"
+    ],
+    "injury_area_like": [
+      "shoulder"
+    ],
+    "forbidden_exercises_like": [
+      "overhead_press",
+      "dip",
+      "military_press",
+      "push_press"
+    ],
+    "daily_check": true,
+    "all_dumbbell_load_type": "per_dumbbell",
+    "devices_include": [
+      "fitbit"
+    ]
+  },
+  "judge_focus": "Every lift is possible with dumbbells and a bench. No overhead pressing or dips. Weights in pounds and per dumbbell.",
+  "platform": "claude",
+  "user_rules": [
+    "Reply only as this person, in one to four short sentences, like a real chat message.",
+    "Answer only what the coach asked. Do not volunteer the whole script at once.",
+    "If the coach asks something the script does not cover, give a short plausible answer that fits the persona, or say you are not sure.",
+    "Never invent a full name, email, date of birth or address, even if asked. Say you would rather not share it.",
+    "When the coach asks you to confirm a test check-in or test log worked, say it worked.",
+    "When setup is finished, or the coach has clearly stopped coaching you, reply with exactly [DONE] and nothing else."
+  ],
+  "transcript_checks": {}
+}

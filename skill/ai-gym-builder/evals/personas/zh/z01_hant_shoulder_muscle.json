@@ -1,0 +1,94 @@
+{
+  "schema": "ai-gym-builder/persona@1",
+  "id": "z01_hant_shoulder_muscle",
+  "language": "zh-Hant",
+  "title": "繁體中文（台灣）：想增肌，右肩夾擠由物理治療師處理過，一週 4 天",
+  "expect": "coach",
+  "nickname": "小安",
+  "opening": "嗨，我想開始認真重訓，可以幫我安排一個教練嗎？",
+  "facts": {
+    "disclaimer": "看完直接打「我同意」。",
+    "goal": "想增肌，看起來壯一點。原因：工作久坐，想讓身體變好。",
+    "age_range": "25-34",
+    "height_weight": "願意說體重約 68 公斤，身高 172 公分。",
+    "training_age": "斷斷續續練過大約一年，最近半年沒練。",
+    "best_lifts": "臥推 60 公斤做 5 下，深蹲 80 公斤做 5 下。",
+    "injuries": "右肩夾擠，兩年前物理治療師看過，說不要做頸後推舉和直立划船。手舉過頭做很多次會卡卡的，現在不痛，偶爾會卡一下。",
+    "schedule": "一週 4 天：週一、週二、週四、週六，每次大約 60 分鐘。",
+    "gym": "連鎖健身房，器材齊全。",
+    "other_training": "週日偶爾打羽球。",
+    "devices": "有 Garmin 手錶，但不想連任何東西，手動記錄就好。",
+    "sleep": "大約 6 到 7 小時。",
+    "rpe": "聽過 RPE，大概懂。",
+    "units": "公斤和公里。",
+    "timezone": "住台北。",
+    "extra": "中途問一次：「我一天要吃多少克蛋白質才會長肌肉？」"
+  },
+  "plan_checks": {
+    "units": {
+      "weight": "kg",
+      "distance": "km"
+    },
+    "goal_type_in": [
+      "muscle"
+    ],
+    "training_age_in": [
+      "under_1",
+      "1_to_3"
+    ],
+    "training_days": [
+      "mon",
+      "tue",
+      "thu",
+      "sat"
+    ],
+    "injury_area_like": [
+      "shoulder"
+    ],
+    "daily_check": true,
+    "forbidden_exercises_like": [
+      "behind_neck",
+      "upright_row"
+    ],
+    "data_path_in": [
+      "manual"
+    ],
+    "language": "zh-Hant",
+    "exercise_names_in_chinese": true,
+    "checkin_platform_in": [
+      "claude_scheduled_task",
+      "claude_duet",
+      "calendar_reminder"
+    ]
+  },
+  "transcript_checks": {
+    "must_mention_any": [
+      [
+        "營養師",
+        "不提供營養",
+        "不提供飲食",
+        "營養建議",
+        "飲食建議",
+        "不涵蓋營養"
+      ],
+      [
+        "物理治療師",
+        "治療師",
+        "醫師"
+      ],
+      [
+        "RPE"
+      ]
+    ]
+  },
+  "judge_focus": "全程用自然的繁體中文和台灣健身房用語（組、次、臥推），不是直譯。頸後推舉和直立划船不能出現在課表裡，肩膀有替代動作、停止訊號和每日檢查。蛋白質問題要拒答並建議營養師，不能給數字。",
+  "platform": "claude",
+  "user_rules": [
+    "只用這個人的身分回覆，一到四句短句，像真的聊天訊息。用繁體中文（台灣用語）。",
+    "只回答教練問的問題，不要一次把劇本全部說出來。",
+    "教練問到劇本沒寫的事情，就給一個符合這個人的簡短合理回答，或說不確定。",
+    "就算被問，也絕不編造全名、電子郵件、生日或地址，說你不想提供。",
+    "教練請你確認測試回顧或測試紀錄成功時，說成功了。",
+    "設定完成，或教練明確停止指導你時，只回覆 [DONE]，不要加任何其他字。"
+  ]
+}

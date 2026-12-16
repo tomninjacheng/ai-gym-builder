@@ -1,0 +1,21 @@
+{
+  "about": "Test run, write works.",
+  "only": [
+    "2027-01-05T07:30"
+  ],
+  "runs": [
+    {
+      "run_at": "2027-01-05T07:30",
+      "reviewed": [
+        "2027-01-04"
+      ],
+      "changes": [],
+      "coach_notes": {
+        "2027-01-04": "Solid start. Bench stays at 70 kg until all 4 sets reach 8 reps."
+      },
+      "write_ok": true,
+      "verified_at": "2027-01-05T07:30",
+      "message": "Your coach check-in is working. From now on I review your logs at 07:30 the morning after each training day. Bench stays at 70 kg until all 4 sets reach 8 reps. Lower A today."
+    }
+  ]
+}

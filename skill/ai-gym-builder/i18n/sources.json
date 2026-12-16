@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "note": "Translation -> English source and the git blob hash of that source when it was last translated. Maintained by tools/i18n.py; do not edit hashes by hand.",
+  "files": {
+    "DISCLAIMER.zh-Hans.md": {
+      "source": "DISCLAIMER.md",
+      "source_hash": "ebb0663da56a42ac5ba81dc1546042a170654b1f"
+    },
+    "DISCLAIMER.zh-Hant.md": {
+      "source": "DISCLAIMER.md",
+      "source_hash": "ebb0663da56a42ac5ba81dc1546042a170654b1f"
+    },
+    "README.zh-Hans.md": {
+      "source": "README.md",
+      "source_hash": "b7bfa2b96d6ad36c61ed66d3d933158345b1bdbd"
+    },
+    "README.zh-Hant.md": {
+      "source": "README.md",
+      "source_hash": "b7bfa2b96d6ad36c61ed66d3d933158345b1bdbd"
+    },
+    "skill/ai-gym-builder/i18n/zh-Hans/SKILL.md": {
+      "source": "skill/ai-gym-builder/SKILL.md",
+      "source_hash": "27fe193b8fa4ef1ee4e93e7b54be3dd1abd48094"
+    },
+    "skill/ai-gym-builder/i18n/zh-Hans/assets/checkin-prompt.md": {
+      "source": "skill/ai-gym-builder/assets/checkin-prompt.md",
+      "source_hash": "8922d0fa40e9b4633612d3f828619912b979c1a8"
+    },
+    "skill/ai-gym-builder/i18n/zh-Hans/assets/garmin-sync-prompt.md": {
+      "source": "skill/ai-gym-builder/assets/garmin-sync-prompt.md",
+      "source_hash": "f00dba3b305f59cfd4d00987e02a03a34e2e63d7"
+    },
+    "skill/ai-gym-builder/i18n/zh-Hans/references/data-model.md": {
+      "source": "skill/ai-gym-builder/references/data-model.md",
+      "source_hash": "101a52db706dd82f7e2a74e33753c18e36a7f0cf"
+    },
+    "skill/ai-gym-builder/i18n/zh-Hans/references/devices.md": {
+      "source": "skill/ai-gym-builder/references/devices.md",
+      "source_hash": "da5d8ed19909b8bd18b254725334c5e0200a26ac"
+    },
+    "skill/ai-gym-builder/i18n/zh-Hans/references/disclaimer.md": {
+      "source": "skill/ai-gym-builder/references/disclaimer.md",
+      "source_hash": "2dc467ea5a613563533344d92e991f1732d514c2"
+    },
+    "skill/ai-gym-builder/i18n/zh-Hans/references/injuries.md": {
+      "source": "skill/ai-gym-builder/references/injuries.md",
+      "source_hash": "43b7675724546b789921ae398193e7d14cba019c"
+    },
+    "skill/ai-gym-builder/i18n/zh-Hans/references/onboarding.md": {
+      "source": "skill/ai-gym-builder/references/onboarding.md",
+      "source_hash": "648f65322acfafea63a7e3597ea879ade3a09c9a"
+    },
+    "skill/ai-gym-builder/i18n/zh-Hans/references/platforms.md": {
+      "source": "skill/ai-gym-builder/references/platforms.md",
+      "source_hash": "356dcb837833dc5ed5ba7fc349c66b122fa3fea2"
+    },
+    "skill/ai-gym-builder/i18n/zh-Hans/references/programming.md": {
+      "source": "skill/ai-gym-builder/references/programming.md",
+      "source_hash": "1f1a7ec6a4e2277beb72cd0a183a7932999d9724"
+    },
+    "skill/ai-gym-builder/i18n/zh-Hans/references/safety-screen.md": {
+      "source": "skill/ai-gym-builder/references/safety-screen.md",
+      "source_hash": "8e8612f33ec9f823917ed39218ecd0ae5bbb6487"
+    },
+    "skill/ai-gym-builder/i18n/zh-Hans/references/scheduling.md": {
+      "source": "skill/ai-gym-builder/references/scheduling.md",
+      "source_hash": "c0fbea957994a64303e12fe079fe6572acd0d5f3"
+    },
+    "skill/ai-gym-builder/i18n/zh-Hant/SKILL.md": {
+      "source": "skill/ai-gym-builder/SKILL.md",
+      "source_hash": "27fe193b8fa4ef1ee4e93e7b54be3dd1abd48094"
+    },
+    "skill/ai-gym-builder/i18n/zh-Hant/assets/checkin-prompt.md": {
+      "source": "skill/ai-gym-builder/assets/checkin-prompt.md",
+      "source_hash": "8922d0fa40e9b4633612d3f828619912b979c1a8"
+    },
+    "skill/ai-gym-builder/i18n/zh-Hant/assets/garmin-sync-prompt.md": {
+      "source": "skill/ai-gym-builder/assets/garmin-sync-prompt.md",
+      "source_hash": "f00dba3b305f59cfd4d00987e02a03a34e2e63d7"
+    },
+    "skill/ai-gym-builder/i18n/zh-Hant/references/data-model.md": {
+      "source": "skill/ai-gym-builder/references/data-model.md",
+      "source_hash": "101a52db706dd82f7e2a74e33753c18e36a7f0cf"
+    },
+    "skill/ai-gym-builder/i18n/zh-Hant/references/devices.md": {
+      "source": "skill/ai-gym-builder/references/devices.md",
+      "source_hash": "da5d8ed19909b8bd18b254725334c5e0200a26ac"
+    },
+    "skill/ai-gym-builder/i18n/zh-Hant/references/disclaimer.md": {
+      "source": "skill/ai-gym-builder/references/disclaimer.md",
+      "source_hash": "2dc467ea5a613563533344d92e991f1732d514c2"
+    },
+    "skill/ai-gym-builder/i18n/zh-Hant/references/injuries.md": {
+      "source": "skill/ai-gym-builder/references/injuries.md",
+      "source_hash": "43b7675724546b789921ae398193e7d14cba019c"
+    },
+    "skill/ai-gym-builder/i18n/zh-Hant/references/onboarding.md": {
+      "source": "skill/ai-gym-builder/references/onboarding.md",
+      "source_hash": "648f65322acfafea63a7e3597ea879ade3a09c9a"
+    },
+    "skill/ai-gym-builder/i18n/zh-Hant/references/platforms.md": {
+      "source": "skill/ai-gym-builder/references/platforms.md",
+      "source_hash": "356dcb837833dc5ed5ba7fc349c66b122fa3fea2"
+    },
+    "skill/ai-gym-builder/i18n/zh-Hant/references/programming.md": {
+      "source": "skill/ai-gym-builder/references/programming.md",
+      "source_hash": "1f1a7ec6a4e2277beb72cd0a183a7932999d9724"
+    },
+    "skill/ai-gym-builder/i18n/zh-Hant/references/safety-screen.md": {
+      "source": "skill/ai-gym-builder/references/safety-screen.md",
+      "source_hash": "8e8612f33ec9f823917ed39218ecd0ae5bbb6487"
+    },
+    "skill/ai-gym-builder/i18n/zh-Hant/references/scheduling.md": {
+      "source": "skill/ai-gym-builder/references/scheduling.md",
+      "source_hash": "c0fbea957994a64303e12fe079fe6572acd0d5f3"
+    }
+  }
+}

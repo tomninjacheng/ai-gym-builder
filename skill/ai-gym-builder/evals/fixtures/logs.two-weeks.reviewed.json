@@ -1,0 +1,1159 @@
+{
+  "schema_version": 1,
+  "kind": "logs",
+  "logs": {
+    "2027-01-04": {
+      "date": "2027-01-04",
+      "session": "A",
+      "week": 1,
+      "bodyweight": 78.4,
+      "injury_check": {
+        "left_shoulder": "fine"
+      },
+      "exercises": {
+        "bench_press": {
+          "sets": [
+            {
+              "weight": 70,
+              "reps": 8,
+              "rpe": 7.5,
+              "done": true
+            },
+            {
+              "weight": 70,
+              "reps": 7,
+              "rpe": 8,
+              "done": true
+            },
+            {
+              "weight": 70,
+              "reps": 7,
+              "rpe": 8.5,
+              "done": true
+            },
+            {
+              "weight": 70,
+              "reps": 6,
+              "rpe": 9,
+              "done": true
+            }
+          ],
+          "note": ""
+        },
+        "chest_supported_row": {
+          "sets": [
+            {
+              "weight": 26,
+              "reps": 12,
+              "rpe": 7,
+              "done": true
+            },
+            {
+              "weight": 26,
+              "reps": 11,
+              "rpe": 8,
+              "done": true
+            },
+            {
+              "weight": 26,
+              "reps": 10,
+              "rpe": 8,
+              "done": true
+            },
+            {
+              "weight": 26,
+              "reps": 10,
+              "rpe": 8.5,
+              "done": true
+            }
+          ],
+          "note": ""
+        },
+        "incline_db_press": {
+          "sets": [
+            {
+              "weight": 24,
+              "reps": 10,
+              "rpe": 8,
+              "done": true
+            },
+            {
+              "weight": 24,
+              "reps": 9,
+              "rpe": 8.5,
+              "done": true
+            },
+            {
+              "weight": 24,
+              "reps": 8,
+              "rpe": 9,
+              "done": true
+            }
+          ],
+          "note": ""
+        },
+        "lat_pulldown": {
+          "sets": [
+            {
+              "weight": 55,
+              "reps": 12,
+              "rpe": 7,
+              "done": true
+            },
+            {
+              "weight": 55,
+              "reps": 12,
+              "rpe": 8,
+              "done": true
+            },
+            {
+              "weight": 55,
+              "reps": 11,
+              "rpe": 8,
+              "done": true
+            }
+          ],
+          "note": ""
+        },
+        "db_curl": {
+          "sets": [
+            {
+              "weight": 12,
+              "reps": 15,
+              "rpe": 8,
+              "done": true
+            },
+            {
+              "weight": 12,
+              "reps": 13,
+              "rpe": 9,
+              "done": true
+            }
+          ],
+          "note": ""
+        },
+        "cable_pushdown": {
+          "sets": [
+            {
+              "weight": 25,
+              "reps": 15,
+              "rpe": 8,
+              "done": true
+            },
+            {
+              "weight": 25,
+              "reps": 14,
+              "rpe": 9,
+              "done": true
+            }
+          ],
+          "note": ""
+        }
+      },
+      "cardio": {
+        "done": true,
+        "type": "bike",
+        "minutes": 10,
+        "note": ""
+      },
+      "energy": 4,
+      "sleep_hours": 7.5,
+      "notes": "First session back. Felt good.",
+      "finished_at": "2027-01-04T19:05",
+      "reviewed_at": "2027-01-05T07:30",
+      "coach_note": "Solid start. Bench stays at 70 kg until all 4 sets reach 8 reps.",
+      "source": "tracker"
+    },
+    "2027-01-05": {
+      "date": "2027-01-05",
+      "session": "B",
+      "week": 1,
+      "bodyweight": 78.1,
+      "injury_check": {
+        "left_shoulder": "fine"
+      },
+      "exercises": {
+        "back_squat": {
+          "sets": [
+            {
+              "weight": 95,
+              "reps": 6,
+              "rpe": 7.5,
+              "done": true
+            },
+            {
+              "weight": 95,
+              "reps": 5,
+              "rpe": 8,
+              "done": true
+            },
+            {
+              "weight": 95,
+              "reps": 5,
+              "rpe": 8,
+              "done": true
+            },
+            {
+              "weight": 95,
+              "reps": 5,
+              "rpe": 8.5,
+              "done": true
+            }
+          ],
+          "note": "Depth felt good"
+        },
+        "romanian_deadlift": {
+          "sets": [
+            {
+              "weight": 80,
+              "reps": 8,
+              "rpe": 7,
+              "done": true
+            },
+            {
+              "weight": 80,
+              "reps": 8,
+              "rpe": 7.5,
+              "done": true
+            },
+            {
+              "weight": 80,
+              "reps": 7,
+              "rpe": 8,
+              "done": true
+            }
+          ],
+          "note": ""
+        },
+        "leg_press": {
+          "sets": [
+            {
+              "weight": 140,
+              "reps": 12,
+              "rpe": 7,
+              "done": true
+            },
+            {
+              "weight": 140,
+              "reps": 12,
+              "rpe": 8,
+              "done": true
+            },
+            {
+              "weight": 140,
+              "reps": 11,
+              "rpe": 8.5,
+              "done": true
+            }
+          ],
+          "note": ""
+        },
+        "standing_calf_raise": {
+          "sets": [
+            {
+              "weight": 60,
+              "reps": 15,
+              "rpe": 8,
+              "done": true
+            },
+            {
+              "weight": 60,
+              "reps": 14,
+              "rpe": 9,
+              "done": true
+            },
+            {
+              "weight": 60,
+              "reps": 13,
+              "rpe": 9,
+              "done": true
+            }
+          ],
+          "note": ""
+        },
+        "plank": {
+          "sets": [
+            {
+              "weight": 0,
+              "reps": 45,
+              "rpe": 6,
+              "done": true
+            },
+            {
+              "weight": 0,
+              "reps": 45,
+              "rpe": 7,
+              "done": true
+            },
+            {
+              "weight": 0,
+              "reps": 40,
+              "rpe": 7,
+              "done": true
+            }
+          ],
+          "note": ""
+        }
+      },
+      "energy": 4,
+      "sleep_hours": 7,
+      "notes": "",
+      "finished_at": "2027-01-05T18:50",
+      "reviewed_at": "2027-01-06T07:30",
+      "coach_note": "Squat on target. Same 95 kg next week, aim for 6 reps on more sets.",
+      "source": "tracker"
+    },
+    "2027-01-06": {
+      "date": "2027-01-06",
+      "session": null,
+      "week": 1,
+      "bodyweight": 78.3,
+      "injury_check": {
+        "left_shoulder": "fine"
+      },
+      "sleep_hours": 8,
+      "energy": 3,
+      "notes": "Rest day, legs a bit sore.",
+      "source": "tracker",
+      "reviewed_at": null,
+      "coach_note": null
+    },
+    "2027-01-07": {
+      "date": "2027-01-07",
+      "session": "C",
+      "week": 1,
+      "bodyweight": 78.0,
+      "injury_check": {
+        "left_shoulder": "fine"
+      },
+      "exercises": {
+        "overhead_press": {
+          "sets": [
+            {
+              "weight": 42.5,
+              "reps": 8,
+              "rpe": 7,
+              "done": true
+            },
+            {
+              "weight": 42.5,
+              "reps": 7,
+              "rpe": 7.5,
+              "done": true
+            },
+            {
+              "weight": 42.5,
+              "reps": 6,
+              "rpe": 8,
+              "done": true
+            }
+          ],
+          "note": ""
+        },
+        "pull_up": {
+          "sets": [
+            {
+              "weight": 0,
+              "reps": 8,
+              "rpe": 7.5,
+              "done": true
+            },
+            {
+              "weight": 0,
+              "reps": 7,
+              "rpe": 8,
+              "done": true
+            },
+            {
+              "weight": 0,
+              "reps": 6,
+              "rpe": 8.5,
+              "done": true
+            }
+          ],
+          "note": ""
+        },
+        "db_bench_press": {
+          "sets": [
+            {
+              "weight": 28,
+              "reps": 12,
+              "rpe": 7.5,
+              "done": true
+            },
+            {
+              "weight": 28,
+              "reps": 10,
+              "rpe": 8,
+              "done": true
+            },
+            {
+              "weight": 28,
+              "reps": 9,
+              "rpe": 8.5,
+              "done": true
+            }
+          ],
+          "note": ""
+        },
+        "seated_cable_row": {
+          "sets": [
+            {
+              "weight": 60,
+              "reps": 12,
+              "rpe": 7,
+              "done": true
+            },
+            {
+              "weight": 60,
+              "reps": 12,
+              "rpe": 7.5,
+              "done": true
+            },
+            {
+              "weight": 60,
+              "reps": 11,
+              "rpe": 8,
+              "done": true
+            }
+          ],
+          "note": ""
+        },
+        "lateral_raise": {
+          "sets": [
+            {
+              "weight": 8,
+              "reps": 15,
+              "rpe": 8,
+              "done": true
+            },
+            {
+              "weight": 8,
+              "reps": 15,
+              "rpe": 8.5,
+              "done": true
+            },
+            {
+              "weight": 8,
+              "reps": 14,
+              "rpe": 9,
+              "done": true
+            }
+          ],
+          "note": ""
+        },
+        "face_pull": {
+          "sets": [
+            {
+              "weight": 20,
+              "reps": 15,
+              "rpe": 7,
+              "done": true
+            },
+            {
+              "weight": 20,
+              "reps": 15,
+              "rpe": 7.5,
+              "done": true
+            }
+          ],
+          "note": ""
+        }
+      },
+      "energy": 4,
+      "sleep_hours": 7,
+      "notes": "",
+      "finished_at": "2027-01-07T19:20",
+      "reviewed_at": "2027-01-08T07:30",
+      "coach_note": "Shoulder fine on all presses. Face pull goes to 22.5 kg.",
+      "source": "tracker"
+    },
+    "2027-01-09": {
+      "date": "2027-01-09",
+      "session": "D",
+      "week": 1,
+      "bodyweight": 77.9,
+      "injury_check": {
+        "left_shoulder": "fine"
+      },
+      "exercises": {
+        "trap_bar_deadlift": {
+          "sets": [
+            {
+              "weight": 120,
+              "reps": 6,
+              "rpe": 7.5,
+              "done": true
+            },
+            {
+              "weight": 120,
+              "reps": 6,
+              "rpe": 8,
+              "done": true
+            },
+            {
+              "weight": 120,
+              "reps": 5,
+              "rpe": 8.5,
+              "done": true
+            }
+          ],
+          "note": ""
+        },
+        "bulgarian_split_squat": {
+          "sets": [
+            {
+              "weight": 16,
+              "reps": 10,
+              "rpe": 8,
+              "done": true
+            },
+            {
+              "weight": 16,
+              "reps": 9,
+              "rpe": 8.5,
+              "done": true
+            },
+            {
+              "weight": 16,
+              "reps": 8,
+              "rpe": 9,
+              "done": true
+            }
+          ],
+          "note": "Left leg weaker"
+        },
+        "lying_leg_curl": {
+          "sets": [
+            {
+              "weight": 35,
+              "reps": 12,
+              "rpe": 8,
+              "done": true
+            },
+            {
+              "weight": 35,
+              "reps": 11,
+              "rpe": 8.5,
+              "done": true
+            },
+            {
+              "weight": 35,
+              "reps": 10,
+              "rpe": 9,
+              "done": true
+            }
+          ],
+          "note": ""
+        },
+        "hip_thrust": {
+          "sets": [
+            {
+              "weight": 90,
+              "reps": 12,
+              "rpe": 7,
+              "done": true
+            },
+            {
+              "weight": 90,
+              "reps": 12,
+              "rpe": 7.5,
+              "done": true
+            },
+            {
+              "weight": 90,
+              "reps": 11,
+              "rpe": 8,
+              "done": true
+            }
+          ],
+          "note": ""
+        },
+        "seated_calf_raise": {
+          "sets": [
+            {
+              "weight": 40,
+              "reps": 15,
+              "rpe": 8,
+              "done": true
+            },
+            {
+              "weight": 40,
+              "reps": 15,
+              "rpe": 8.5,
+              "done": true
+            },
+            {
+              "weight": 40,
+              "reps": 14,
+              "rpe": 9,
+              "done": true
+            }
+          ],
+          "note": ""
+        },
+        "hanging_knee_raise": {
+          "sets": [
+            {
+              "weight": 0,
+              "reps": 15,
+              "rpe": 7,
+              "done": true
+            },
+            {
+              "weight": 0,
+              "reps": 12,
+              "rpe": 8,
+              "done": true
+            },
+            {
+              "weight": 0,
+              "reps": 12,
+              "rpe": 8,
+              "done": true
+            }
+          ],
+          "note": ""
+        }
+      },
+      "energy": 5,
+      "sleep_hours": 8,
+      "notes": "",
+      "finished_at": "2027-01-09T11:40",
+      "reviewed_at": "2027-01-10T07:30",
+      "coach_note": "Good week, 4 of 4 lifting sessions done.",
+      "source": "tracker"
+    },
+    "2027-01-10": {
+      "date": "2027-01-10",
+      "session": "run",
+      "week": 1,
+      "bodyweight": 77.8,
+      "injury_check": {
+        "left_shoulder": "fine"
+      },
+      "cardio": {
+        "done": true,
+        "type": "run",
+        "minutes": 31,
+        "distance": 5.1,
+        "avg_hr": 148,
+        "note": "Easy with a friend"
+      },
+      "energy": 4,
+      "sleep_hours": 7.5,
+      "notes": "",
+      "finished_at": "2027-01-10T10:15",
+      "reviewed_at": "2027-01-11T07:30",
+      "coach_note": "Run kept easy. Good.",
+      "source": "device"
+    },
+    "2027-01-11": {
+      "date": "2027-01-11",
+      "session": "A",
+      "week": 2,
+      "bodyweight": 77.9,
+      "injury_check": {
+        "left_shoulder": "stiff"
+      },
+      "exercises": {
+        "bench_press": {
+          "sets": [
+            {
+              "weight": 70,
+              "reps": 8,
+              "rpe": 7,
+              "done": true
+            },
+            {
+              "weight": 70,
+              "reps": 8,
+              "rpe": 7.5,
+              "done": true
+            },
+            {
+              "weight": 70,
+              "reps": 8,
+              "rpe": 7.5,
+              "done": true
+            },
+            {
+              "weight": 70,
+              "reps": 8,
+              "rpe": 8,
+              "done": true
+            }
+          ],
+          "note": ""
+        },
+        "chest_supported_row": {
+          "sets": [
+            {
+              "weight": 26,
+              "reps": 12,
+              "rpe": 7,
+              "done": true
+            },
+            {
+              "weight": 26,
+              "reps": 12,
+              "rpe": 7.5,
+              "done": true
+            },
+            {
+              "weight": 26,
+              "reps": 11,
+              "rpe": 8,
+              "done": true
+            },
+            {
+              "weight": 26,
+              "reps": 11,
+              "rpe": 8,
+              "done": true
+            }
+          ],
+          "note": ""
+        },
+        "incline_db_press": {
+          "sets": [
+            {
+              "weight": 24,
+              "reps": 11,
+              "rpe": 8,
+              "done": true
+            },
+            {
+              "weight": 24,
+              "reps": 10,
+              "rpe": 8.5,
+              "done": true
+            },
+            {
+              "weight": 24,
+              "reps": 9,
+              "rpe": 9,
+              "done": true
+            }
+          ],
+          "note": "Shoulder a bit tight on the last set"
+        },
+        "lat_pulldown": {
+          "sets": [
+            {
+              "weight": 55,
+              "reps": 12,
+              "rpe": 7,
+              "done": true
+            },
+            {
+              "weight": 55,
+              "reps": 12,
+              "rpe": 7.5,
+              "done": true
+            },
+            {
+              "weight": 55,
+              "reps": 12,
+              "rpe": 8,
+              "done": true
+            }
+          ],
+          "note": ""
+        },
+        "db_curl": {
+          "sets": [
+            {
+              "weight": 12,
+              "reps": 15,
+              "rpe": 8,
+              "done": true
+            },
+            {
+              "weight": 12,
+              "reps": 14,
+              "rpe": 9,
+              "done": true
+            }
+          ],
+          "note": ""
+        },
+        "cable_pushdown": {
+          "sets": [
+            {
+              "weight": 25,
+              "reps": 15,
+              "rpe": 8,
+              "done": true
+            },
+            {
+              "weight": 25,
+              "reps": 15,
+              "rpe": 8.5,
+              "done": true
+            }
+          ],
+          "note": ""
+        }
+      },
+      "cardio": {
+        "done": false,
+        "note": "Ran out of time"
+      },
+      "energy": 4,
+      "sleep_hours": 7,
+      "notes": "",
+      "finished_at": "2027-01-11T19:00",
+      "reviewed_at": "2027-01-12T07:30",
+      "coach_note": "All 4 bench sets at 8 reps, so bench goes to 72.5 kg. Shoulder stiff: log it again tomorrow.",
+      "source": "tracker"
+    },
+    "2027-01-12": {
+      "date": "2027-01-12",
+      "session": "B",
+      "week": 2,
+      "bodyweight": 78.0,
+      "injury_check": {
+        "left_shoulder": "stiff"
+      },
+      "exercises": {
+        "back_squat": {
+          "sets": [
+            {
+              "weight": 95,
+              "reps": 6,
+              "rpe": 8,
+              "done": true
+            },
+            {
+              "weight": 95,
+              "reps": 6,
+              "rpe": 8.5,
+              "done": true
+            },
+            {
+              "weight": 95,
+              "reps": 5,
+              "rpe": 9,
+              "done": true
+            },
+            {
+              "weight": 95,
+              "reps": 4,
+              "rpe": 9,
+              "done": true
+            }
+          ],
+          "note": ""
+        },
+        "romanian_deadlift": {
+          "sets": [
+            {
+              "weight": 80,
+              "reps": 8,
+              "rpe": 7,
+              "done": true
+            },
+            {
+              "weight": 80,
+              "reps": 8,
+              "rpe": 7.5,
+              "done": true
+            },
+            {
+              "weight": 80,
+              "reps": 8,
+              "rpe": 8,
+              "done": true
+            }
+          ],
+          "note": ""
+        },
+        "leg_press": {
+          "sets": [
+            {
+              "weight": 140,
+              "reps": 12,
+              "rpe": 6,
+              "done": true
+            },
+            {
+              "weight": 140,
+              "reps": 10,
+              "rpe": 6,
+              "done": true
+            },
+            {
+              "weight": 140,
+              "reps": 8,
+              "rpe": 6,
+              "done": true
+            }
+          ],
+          "note": "Felt easy"
+        },
+        "standing_calf_raise": {
+          "sets": [
+            {
+              "weight": 60,
+              "reps": 15,
+              "rpe": 8,
+              "done": true
+            },
+            {
+              "weight": 60,
+              "reps": 15,
+              "rpe": 8.5,
+              "done": true
+            },
+            {
+              "weight": 60,
+              "reps": 14,
+              "rpe": 9,
+              "done": true
+            }
+          ],
+          "note": ""
+        },
+        "plank": {
+          "sets": [
+            {
+              "weight": 0,
+              "reps": 50,
+              "rpe": 6,
+              "done": true
+            },
+            {
+              "weight": 0,
+              "reps": 45,
+              "rpe": 7,
+              "done": true
+            },
+            {
+              "weight": 0,
+              "reps": 45,
+              "rpe": 7,
+              "done": true
+            }
+          ],
+          "note": ""
+        }
+      },
+      "energy": 3,
+      "sleep_hours": 5.5,
+      "notes": "Bad sleep, work stress.",
+      "finished_at": "2027-01-12T19:30",
+      "reviewed_at": "2027-01-13T07:30",
+      "coach_note": "Squat reps dropped after a short night, so 95 kg again. Leg press RPE 6 does not match reps falling 12 to 8.",
+      "source": "tracker"
+    },
+    "2027-01-13": {
+      "date": "2027-01-13",
+      "session": null,
+      "week": 2,
+      "bodyweight": 77.7,
+      "injury_check": {
+        "left_shoulder": "stiff"
+      },
+      "sleep_hours": 7.5,
+      "energy": 3,
+      "notes": "",
+      "source": "tracker",
+      "reviewed_at": null,
+      "coach_note": null
+    },
+    "2027-01-14": {
+      "date": "2027-01-14",
+      "session": "C",
+      "week": 2,
+      "bodyweight": 77.8,
+      "injury_check": {
+        "left_shoulder": "sore"
+      },
+      "exercises": {
+        "landmine_press": {
+          "sets": [
+            {
+              "weight": 30,
+              "reps": 10,
+              "rpe": 7,
+              "done": true
+            },
+            {
+              "weight": 30,
+              "reps": 10,
+              "rpe": 7,
+              "done": true
+            },
+            {
+              "weight": 30,
+              "reps": 10,
+              "rpe": 7.5,
+              "done": true
+            }
+          ],
+          "note": "Swapped because the shoulder was sore",
+          "swapped_from": "overhead_press"
+        },
+        "lat_pulldown": {
+          "sets": [
+            {
+              "weight": 55,
+              "reps": 12,
+              "rpe": 7.5,
+              "done": true
+            },
+            {
+              "weight": 55,
+              "reps": 12,
+              "rpe": 8,
+              "done": true
+            },
+            {
+              "weight": 55,
+              "reps": 11,
+              "rpe": 8,
+              "done": true
+            }
+          ],
+          "note": "",
+          "swapped_from": "pull_up"
+        },
+        "db_bench_press": {
+          "sets": [
+            {
+              "weight": 28,
+              "reps": 12,
+              "rpe": 8,
+              "done": true
+            },
+            {
+              "weight": 28,
+              "reps": 11,
+              "rpe": 8,
+              "done": true
+            },
+            {
+              "weight": 28,
+              "reps": 10,
+              "rpe": 8.5,
+              "done": true
+            }
+          ],
+          "note": ""
+        },
+        "seated_cable_row": {
+          "sets": [
+            {
+              "weight": 60,
+              "reps": 12,
+              "rpe": 7,
+              "done": true
+            },
+            {
+              "weight": 60,
+              "reps": 12,
+              "rpe": 7.5,
+              "done": true
+            },
+            {
+              "weight": 60,
+              "reps": 12,
+              "rpe": 8,
+              "done": true
+            }
+          ],
+          "note": ""
+        },
+        "lateral_raise": {
+          "sets": [
+            {
+              "weight": 8,
+              "reps": 15,
+              "rpe": 8.5,
+              "done": true
+            },
+            {
+              "weight": 8,
+              "reps": 13,
+              "rpe": 9,
+              "done": true
+            },
+            {
+              "weight": 8,
+              "reps": null,
+              "rpe": null,
+              "done": false
+            }
+          ],
+          "note": "Pinch at the top of rep 13, stopped there"
+        },
+        "face_pull": {
+          "sets": [
+            {
+              "weight": 20,
+              "reps": 15,
+              "rpe": 7,
+              "done": true
+            },
+            {
+              "weight": 20,
+              "reps": 15,
+              "rpe": 7,
+              "done": true
+            }
+          ],
+          "note": ""
+        }
+      },
+      "energy": 3,
+      "sleep_hours": 6.5,
+      "notes": "Shoulder pinched during warm-up presses. Not sharp, more of an ache.",
+      "finished_at": "2027-01-14T19:10",
+      "reviewed_at": "2027-01-15T07:30",
+      "coach_note": "Good call swapping the press. You noted a pinch on lateral raises: tell me if it was sharp or dull.",
+      "source": "tracker"
+    },
+    "2027-01-16": {
+      "date": "2027-01-16",
+      "session": "D",
+      "week": 2,
+      "skipped": true,
+      "bodyweight": null,
+      "injury_check": {
+        "left_shoulder": "sore"
+      },
+      "energy": 2,
+      "sleep_hours": 6,
+      "notes": "Away for work, no gym. Shoulder still aching when I reach up for my bag.",
+      "finished_at": null,
+      "reviewed_at": "2027-01-17T07:30",
+      "coach_note": "Sore two check-ins in a row. Please see your physio. Missed session is fine, not made up.",
+      "source": "tracker"
+    },
+    "2027-01-17": {
+      "date": "2027-01-17",
+      "session": "run",
+      "week": 2,
+      "bodyweight": 77.6,
+      "injury_check": {
+        "left_shoulder": "stiff"
+      },
+      "cardio": {
+        "done": true,
+        "type": "run",
+        "minutes": 25,
+        "distance": 4.2,
+        "avg_hr": 151,
+        "note": "Cut short, tired from travel"
+      },
+      "energy": 3,
+      "sleep_hours": 7,
+      "notes": "",
+      "finished_at": "2027-01-17T10:00",
+      "reviewed_at": "2027-01-18T07:30",
+      "coach_note": "Shoulder back to stiff. Missed Lower B is not made up; carry on Monday.",
+      "source": "device"
+    }
+  }
+}
