@@ -177,7 +177,6 @@ HANS_TERMS = [
     ("全程用繁体中文，使用台湾或香港健身房常用的说法", "全程用简体中文，使用中国大陆健身房常用的说法"),
     ("回复用繁体中文", "回复用简体中文"),
     ("纪录页就会显示繁体中文", "记录页就会显示简体中文"),
-    ("zh-Hant", "zh-Hans"),
     ("单档版（繁体中文）", "单档版（简体中文）"),
     # gym terms
     ("杠铃背蹲举", "杠铃深蹲"), ("背蹲举", "杠铃深蹲"), ("前蹲举", "前蹲"),
@@ -235,15 +234,26 @@ def to_hans(text):
     out = conv.convert(protected)
     for old, new in HANS_TERMS:
         out = out.replace(old, new)
-    # Restore protected spans, switching only i18n paths and language codes.
+    # Restore protected spans as they were. Language codes are switched after.
     def back(m):
-        s = keep[int(m.group(1))].replace("zh-Hant", "zh-Hans")
+        s = keep[int(m.group(1))]
         if re.search(r"[\u4e00-\u9fff]", s) and not s.startswith("http"):
             s = conv.convert(s)
             for old, new in HANS_TERMS:
                 s = s.replace(old, new)
         return s
-    return re.sub(r"\x00(\d+)\x00", back, out)
+    return swap_lang_codes(re.sub(r"\x00(\d+)\x00", back, out))
+
+
+def swap_lang_codes(text):
+    """Point zh-Hant paths and codes at zh-Hans, one line at a time.
+
+    A line that already names zh-Hans lists both variants on purpose
+    ("README.zh-Hant.md, README.zh-Hans.md", "--lang zh-Hant or --lang zh-Hans"),
+    so it is left as it is. Swapping it would name the same file twice.
+    """
+    return "".join(line if "zh-Hans" in line else line.replace("zh-Hant", "zh-Hans")
+                   for line in text.splitlines(keepends=True))
 
 
 def cmd_hans(args):

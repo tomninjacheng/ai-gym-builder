@@ -88,6 +88,17 @@ class SourcesTest(unittest.TestCase):
         # git hash-object of "hello\n"; CRLF counts as LF
         self.assertEqual(i18n.blob_hash_bytes(b"hello\r\n"), "ce013625030ba8dba906f756967f9e9ca394464a")
 
+    def test_hans_keeps_lines_that_name_both_variants(self):
+        text = ("見 [platforms](skill/ai-gym-builder/i18n/zh-Hant/references/platforms.md)\n"
+                "中文是 README.zh-Hant.md、README.zh-Hans.md\n"
+                "加上 `--lang zh-Hant` 或 `--lang zh-Hans`\n"
+                "├── *.zh-Hant.md, *.zh-Hans.md  README\n")
+        self.assertEqual(i18n.swap_lang_codes(text),
+                         "見 [platforms](skill/ai-gym-builder/i18n/zh-Hans/references/platforms.md)\n"
+                         "中文是 README.zh-Hant.md、README.zh-Hans.md\n"
+                         "加上 `--lang zh-Hant` 或 `--lang zh-Hans`\n"
+                         "├── *.zh-Hant.md, *.zh-Hans.md  README\n")
+
     def test_both_variants_have_the_same_files(self):
         files = i18n.load()["files"]
         hant = {t.replace("zh-Hant", "LANG") for t in files if "zh-Hant" in t}
