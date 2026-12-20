@@ -2,13 +2,15 @@
 
 English | [繁體中文](README.zh-Hant.md) | [简体中文](README.zh-Hans.md)
 
-Turn Claude into a personal gym coach, with **a live tracker page on your phone**.
+A personal gym coach that runs in Claude, plus a tracker page on your phone that you use at the gym.
 
-The page is where everything happens. You log each set on it, you watch your progress charts grow on it, and you talk to your coach through it: leave a note on any day or lift ("left knee felt tight", "this felt easy"), and the coach reads it at the next check-in, adjusts your plan, and answers right there on the page.
+It starts with one chat. The coach asks about your goal, your schedule, your gym and any old injuries. Then it writes you a 4 to 8 week strength plan and builds your tracker page. This takes about 20 to 30 minutes, and you can answer most questions with a tap.
 
-Setup is one chat of about 20 to 30 minutes. The coach asks quick questions you mostly answer with a tap, builds a plan around you, then builds your page. The first time you open the page, a short tour shows you how to use it and teaches you how to score your effort (RPE).
+After that, you mostly use the page. Open it at the gym, check what's on today, and log each set as you go. If something feels off, leave a note on that day or lift, like "left knee felt tight" or "this felt easy". At each check-in the coach reads your logs and notes, adjusts the plan, and replies right there on the page.
 
-**You train and log on the page. The coach reads it and adjusts.**
+New to lifting? The first time you open the page, a short tour shows you around and teaches you how to rate how hard a set felt (this is called RPE).
+
+**You train and log. The coach reads it and adjusts.**
 
 <p align="center">
   <img src="docs/screenshots/home.png" width="190" alt="Home screen: today's session with the week's sessions in a row, logged days, and back squat progress toward the goal">
@@ -22,7 +24,7 @@ Setup is one chat of about 20 to 30 minutes. The coach asks quick questions you 
   <img src="docs/screenshots/tour-rpe.png" width="190" alt="RPE trainer in the tour: a table from RPE 10, no reps left, down to 5 to 6, four or more left, with 7 and 8 marked as the usual target">
 </p>
 
-<p align="center"><sub>Screenshots show Riley, a made-up user, 11 weeks into training. Riley is not a real person. The last two show the first-time tour and its RPE trainer.</sub></p>
+<p align="center"><sub>The screenshots show Riley, a made-up user, 11 weeks into training. The last two show the first-time tour and its RPE trainer.</sub></p>
 
 <p align="center"><b><a href="https://tomninjacheng.github.io/ai-gym-builder/demo/">Try the live demo</a></b><br><sub>Riley's tracker in your browser, nothing to install. The link works once GitHub Pages is switched on for this repo. Anything you log there stays in your own browser.</sub></p>
 
@@ -46,35 +48,35 @@ Setup is one chat of about 20 to 30 minutes. The coach asks quick questions you 
 
 ## Set it up in 5 steps
 
-No coding needed. This coach works in **Claude only**, because it builds you a live tracker page with saved data, and other AI assistants cannot build that page yet.
+You don't need to write any code. The coach only works in **Claude**, because it needs to build you a live page that saves your data, and other AI assistants can't do that yet.
 
-You need a Claude account. Scheduled check-ins need a paid plan; everything else works on the free plan.
+You need a Claude account. The free plan covers everything except scheduled check-ins, which need a paid plan.
 
-1. **Download the coach.** Click this link: [ai-gym-builder.zip](https://github.com/tomninjacheng/ai-gym-builder/releases/latest/download/ai-gym-builder.zip). Your browser saves one file. Do not unzip it.
+1. **Download the coach.** Click this link: [ai-gym-builder.zip](https://github.com/tomninjacheng/ai-gym-builder/releases/latest/download/ai-gym-builder.zip). Your browser downloads one file. Leave it zipped.
 2. **Switch on files.** Open [claude.ai](https://claude.ai), click your name or picture, then **Settings**, then **Capabilities**. Turn on **Code execution and file creation** (on some screens it is called **Create and edit files**).
-3. **Add the coach to Claude.** In the sidebar click **Plugins**, then **Add**, then **Upload plugin**, and pick the zip from step 1. If you see **Customize** instead of **Plugins**: click **Customize**, then **Skills**, then **+**, then **Upload a skill**.
+3. **Add the coach to Claude.** In the sidebar click **Plugins**, then **Add**, then **Upload plugin**, and pick the zip from step 1. If you see **Customize** instead of **Plugins**, click **Customize**, then **Skills**, then **+**, then **Upload a skill**.
 4. **Start.** Open a new chat and type: **Set up my gym coach.**
-5. **Answer the questions.** Tap an answer or type your own. Say "skip" to anything you are not sure about. At the end, Claude gives you your tracker page. Open it on your phone and follow the short tour.
+5. **Answer the questions.** Tap an answer or type your own. If you're not sure about something, just say "skip". At the end, Claude gives you your tracker page. Open it on your phone and follow the short tour.
 
-If a menu looks different, Anthropic's help article [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude) has the latest steps (checked December 2026).
+If the menus look different, Anthropic's help article [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude) has the latest steps (checked December 2026).
 
 ## What you get
 
-1. **A live tracker page for your phone.** This is the main thing you use every day:
-   - **Home:** today's session, your week and your latest progress at a glance.
-   - **Today:** your session, with boxes to log weight, reps and how hard each set felt (RPE), plus a notes box for your coach.
+1. **A live tracker page for your phone.** This is what you use every day:
+   - **Home:** today's session, your week and how you're progressing, all on one screen.
+   - **Today:** your session, with boxes for the weight, reps and how hard each set felt (RPE), plus a notes box for your coach.
    - **History:** every day you logged, with the coach's reply under each one.
    - **Progress:** charts for your main lifts, bodyweight and weekly sets.
-   - **Coach:** your goal, your next test, and a dated list of every change to your plan with a one-line reason.
-   - **A first-time tour** and a one-minute **RPE trainer** with a quick quiz. Open them again any time with the **?** button.
-2. **A training plan.** A 4 to 8 week block built from your goal, your experience, your schedule, your gym and any injuries. Lifts that could hurt an old injury are left out, and you get a safer swap for days it feels sore.
-3. **A coach that checks in.** A scheduled check-in (for example, 7:30 the morning after each training day) reads your logs and notes, adjusts weights by clear rules, writes its reply on your page, and messages you first if anything looks like pain or injury.
+   - **Coach:** your goal, your next test, and a dated list of every change to your plan, each with a one-line reason.
+   - **A first-time tour** and a one-minute **RPE trainer** with a quick quiz. Tap the **?** button to see them again any time.
+2. **A training plan.** A 4 to 8 week block built around your goal, experience, schedule, gym and any injuries. Lifts that could aggravate an old injury are left out, and on days it feels sore you get a safer swap.
+3. **A coach that checks in.** At a time you pick (say 7:30 the morning after each training day), the coach reads your logs and notes, adjusts the weights using clear rules, and writes its reply on your page. If anything sounds like pain or an injury, it messages you before it changes anything.
 
 ## What you need
 
 - **A Claude account.** The free plan works. Automatic check-ins need a paid plan. See the table below.
 - **A gym, or some equipment at home.** The coach plans around what you have.
-- **Optional: a watch or health app** (Garmin, Apple Watch and others). Not required. Logging by hand works fine.
+- **Optional: a watch or health app** (Garmin, Apple Watch and others). You don't need one. Logging by hand works fine.
 
 | Claude app | Tracker you get | Coach replies on the page | Automatic check-ins |
 |---|---|---|---|
@@ -82,26 +84,26 @@ If a menu looks different, Anthropic's help article [Use skills in Claude](https
 | Claude Code or Claude Desktop | Tracker page or an HTML file | Yes, when the check-in can reach the file | Yes, with scheduled tasks |
 | Any Claude app on the Free plan | Full live tracker page with saved data | The coach replies in chat when you paste your summary | A calendar reminder, then you paste a summary from the page |
 
-Plans, prices and features change often. The skill checks what your Claude app and plan can actually do before it promises anything. Full details are in [`references/platforms.md`](skill/ai-gym-builder/references/platforms.md).
+Plans, prices and features change often, so the skill checks what your Claude app and plan can actually do before it promises anything. Full details are in [`references/platforms.md`](skill/ai-gym-builder/references/platforms.md).
 
 ## How setup works
 
-1. **Disclaimer.** You read a short disclaimer and type "I agree". Nothing personal is asked before that.
-2. **Safety check.** A few yes or no health questions. Under 18, or a "yes" to a warning sign like chest pain, and the coach stops and points you to the right person.
-3. **About you.** About 15 quick questions, one at a time, each with answers you can tap (or type your own): your goal, experience, schedule, gym, injuries and units (kg or lb, km or miles). Say "use defaults" to answer just four.
+1. **Disclaimer.** You read a short disclaimer and type "I agree". The coach asks nothing personal until you do.
+2. **Safety check.** A few yes or no health questions. If you're under 18, or you say yes to a warning sign like chest pain, the coach stops and tells you who to see instead.
+3. **About you.** About 15 quick questions, one at a time. You can tap an answer or type your own. They cover your goal, experience, schedule, gym, injuries and units (kg or lb, km or miles). Short on time? Say "use defaults" and you only answer four.
 4. **Your watch or health app.** If Claude can read it, the coach looks at your last few weeks. If not, you log by hand.
-5. **Your plan.** The coach shows you week 1 and the block outline in chat. Change anything you like before it builds the tracker.
-6. **Your tracker page.** It builds the page. Open it, take the short tour (or skip it), and log one test set so you know saving works.
-7. **Check-ins.** You pick a time. The coach schedules a check-in and runs it once as a test. It only says "your coach reviews this at 07:30" after that test worked.
-8. **Hand-off card.** A short summary: where your tracker is, when the coach checks in, what to do if something hurts, and how to change the plan.
+5. **Your plan.** The coach shows you week 1 and an outline of the whole block in chat. Change anything you like before it builds the tracker.
+6. **Your tracker page.** The coach builds your page. Open it, take the short tour (or skip it), and log one test set to make sure saving works.
+7. **Check-ins.** You pick a time. The coach schedules a check-in and runs it once as a test. It only tells you "your coach reviews this at 07:30" once that test has worked.
+8. **Hand-off card.** A short summary of where your tracker is, when the coach checks in, what to do if something hurts, and how to change the plan.
 
-After that, you train and log, and the check-ins keep the plan moving. Every 4 to 8 weeks the coach proposes your next block, and you approve it first.
+From then on, you train and log, and the check-ins keep your plan moving. Every 4 to 8 weeks the coach suggests your next block, and nothing changes until you approve it.
 
 ## Other ways to install
 
 ### If the download link does not work
 
-The link in step 1 needs a published release. If it fails, make the zip yourself:
+The link in step 1 only works once a release is published. If it doesn't work, make the zip yourself:
 
 1. On this GitHub page click the green **Code** button, then **Download ZIP**, and unzip it.
 2. Inside, find the folder `skill/ai-gym-builder`. Compress just that folder (Mac: right-click, then **Compress**. Windows: right-click, then **Send to**, then **Compressed (zipped) folder**). Keep the name `ai-gym-builder`, or the upload fails.
@@ -122,7 +124,7 @@ Start Claude Code and type `/ai-gym-builder`, or just ask for a gym coach. See [
 The coach tries these in order and tells you which one it picked:
 
 1. A connector Claude already offers (for example its built-in health link).
-2. A community-made connector. For advanced users only, and with a warning, because it is run by a third party.
+2. A connector made by the community. This is for advanced users only, and the coach warns you first because a third party runs it.
 3. A file you export from your watch app.
 4. A screenshot of your watch app.
 5. Logging by hand. The tracker works fully this way.
@@ -131,11 +133,11 @@ The coach never asks for your watch or account password. Details for each device
 
 ## Safety rules the coach always follows
 
-- It shows the disclaimer and waits for "I agree" before anything personal.
-- Adults only. It stops for under-18s, pregnancy, and "yes" answers on the health screen until you have clearance.
-- It never diagnoses or treats an injury, and never tells you to train through pain. Pain or a stop sign in your log means the coach messages you first, before it changes anything.
-- It never removes a lift from your "avoid" list unless you tell it a doctor or physio cleared it.
-- Weight increases follow fixed small steps, checked by a script before any plan is saved.
+- It shows the disclaimer and waits for "I agree" before asking anything personal.
+- Adults only. It stops for anyone under 18, anyone pregnant, and anyone who answers yes on the health screen, until they have clearance.
+- It never diagnoses or treats an injury, and it never tells you to train through pain. If your log mentions pain or a stop sign, the coach messages you before it changes anything.
+- It never takes a lift off your "avoid" list unless you tell it a doctor or physio has cleared it.
+- Weights go up in small fixed steps, and a script checks them before any plan is saved.
 - No nutrition advice of any kind.
 - It never asks for your full name, date of birth, address, email, phone number or passwords.
 
@@ -144,25 +146,25 @@ The full disclaimer is in [DISCLAIMER.md](DISCLAIMER.md).
 ## Questions
 
 **Who can see my data?**
-Only you and Anthropic, the company that runs Claude. Your plan and logs live in your own Claude account and files. This project has no server and its authors never see your data.
+Only you and Anthropic, the company behind Claude. Your plan and logs stay in your own Claude account and files. This project has no server, and its authors never see your data.
 
 **Does it cost anything?**
-The skill is free. Some Claude features need a paid plan, for example scheduled check-ins. The coach tells you if something is not available on your plan and offers another way.
+The skill is free. Some Claude features, like scheduled check-ins, need a paid plan. If something isn't available on your plan, the coach tells you and offers another way.
 
 **Will it tell me what to eat?**
-No. Version 1 gives no nutrition advice. For that, see a registered dietitian.
+No. Version 1 doesn't give nutrition advice. For that, talk to a registered dietitian.
 
 **Can I use pounds and miles?**
 Yes. You pick kg or lb, and km or miles, during setup.
 
 **Which languages?**
-English, Traditional Chinese and Simplified Chinese. Talk to the coach in Chinese and it answers in Chinese; the tracker has a language switch on the Coach tab. English is the source: a test fails when a Chinese translation is older than its English file, so the two stay in step. See [`skill/ai-gym-builder/i18n/README.md`](skill/ai-gym-builder/i18n/README.md).
+English, Traditional Chinese and Simplified Chinese. Talk to the coach in Chinese and it replies in Chinese, and the tracker has a language switch on the Coach tab. English is the original. A test fails whenever a Chinese translation falls behind its English file, so they stay in sync. See [`skill/ai-gym-builder/i18n/README.md`](skill/ai-gym-builder/i18n/README.md).
 
 **I am a complete beginner. Is this for me?**
-Yes. The coach explains every term the first time and starts with simple plans. The tracker's tour includes a one-minute RPE trainer that teaches you how to score how hard a set felt.
+Yes. The coach explains each term the first time it comes up and starts you on a simple plan. The tour includes a one-minute RPE trainer that teaches you how to rate how hard a set felt.
 
 **Something went wrong. Where do I report it?**
-Open an issue on this repo and pick the form that fits: a bug, a safety concern about the coaching, or a new watch or app. Please do not paste your real health details or logs. Describe the problem in general words instead. Security or privacy problems go through private reporting, not a public issue. See [SECURITY.md](SECURITY.md).
+Open an issue on this repo and pick the form that fits: a bug, a safety concern about the coaching, or a request for a new watch or app. Please don't paste your real health details or logs. Describe the problem in general terms instead. For security or privacy problems, use private reporting rather than a public issue. See [SECURITY.md](SECURITY.md).
 
 ## What is in this repo
 
@@ -191,7 +193,7 @@ ai-gym-builder/
 
 ## For developers: run the checks
 
-You need Python 3.10 or newer. No extra packages are needed for the basic checks.
+You need Python 3.10 or newer. The basic checks need no extra packages.
 
 ```bash
 # Unit tests
@@ -210,7 +212,7 @@ python3 skill/ai-gym-builder/scripts/fill_template.py \
   --out /tmp/riley.html
 ```
 
-Open `/tmp/riley.html?today=2027-01-18` to see the example plan on a training day. The `today` setting pins the date, so the example plan always has a session to show. Add `--lang zh-Hant` or `--lang zh-Hans` for a Chinese page, or open it with `?lang=zh-Hant`.
+Open `/tmp/riley.html?today=2027-01-18` to see the example plan on a training day. The `today` setting pins the date, so there is always a session to show. Add `--lang zh-Hant` or `--lang zh-Hans` for a Chinese page, or open it with `?lang=zh-Hant`.
 
 When an English file changes, `tests/test_i18n.py` fails until its Chinese translations are updated and stamped. The workflow is in [`skill/ai-gym-builder/i18n/README.md`](skill/ai-gym-builder/i18n/README.md).
 
@@ -234,6 +236,6 @@ The full test setup (11 test users, an AI judge, browser checks and a privacy sc
 
 ## Contributing and licence
 
-Help is welcome, especially from coaches, physios and people who use Claude on different apps and plans. Start with [CONTRIBUTING.md](CONTRIBUTING.md).
+Help is welcome, especially from coaches, physios, and people who use Claude on different apps and plans. Start with [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Released under the [MIT licence](LICENSE).
