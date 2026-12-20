@@ -4,7 +4,7 @@ English | [繁體中文](README.zh-Hant.md) | [简体中文](README.zh-Hans.md)
 
 A Claude skill that turns Claude into your personal gym coach and gives you a live tracker page on your phone to use at the gym.
 
-It starts with one chat. The coach asks about your goal, your schedule, your gym and any old injuries. Then it writes you a 4 to 8 week strength plan and builds your tracker page. This takes about 20 to 30 minutes, and you can answer most questions with a tap.
+Once you start the skill in a chat, Claude asks you questions and walks you through setup: your goal, your schedule, your gym and any old injuries. Then it writes you a 4 to 8 week strength plan and builds your tracker page. This takes about 20 to 30 minutes, and you can answer most questions with a tap.
 
 After that, everything happens on your live tracker page. It is an artifact in Claude, which means a web page that Claude builds and keeps in your account, and you can open it on your phone. At the gym, check what's on today and log each set as you go, and your progress charts fill in as you log. If something feels off, leave a note on that day or lift, like "left knee felt tight" or "this felt easy". The coach reads the same page at each check-in, so it sees every set and note you logged. Then it adjusts the plan and replies right there on the page.
 
