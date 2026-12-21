@@ -4,9 +4,13 @@ All notable changes to this project are listed here. Dates are in the format YYY
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-21
+
+The skill becomes a Claude plugin, and setup reads more clearly.
+
 ### Added
 
-- The skill folder is now a Claude plugin (plugin version 1.1.0). `skill/ai-gym-builder/.claude-plugin/plugin.json` holds its name, version and description, and a short `README.md` in the same folder says what the plugin stores and runs. `.claude-plugin/marketplace.json` at the repo root lets Claude Code install it with `/plugin install ai-gym-builder --marketplace tomninjacheng/ai-gym-builder`. Raise `version` in `plugin.json` with every release.
+- The skill folder is now a Claude plugin. `skill/ai-gym-builder/.claude-plugin/plugin.json` holds its name, version and description, and a short `README.md` in the same folder says what the plugin stores and runs. `.claude-plugin/marketplace.json` at the repo root lets Claude Code install it with `/plugin install ai-gym-builder --marketplace tomninjacheng/ai-gym-builder`. Raise `version` in `plugin.json` with every release.
 
 ### Changed
 
