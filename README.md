@@ -198,7 +198,7 @@ ai-gym-builder/
 ├── docs/demo/              the live demo page (made-up user Riley), built by tools/build_demo.py
 ├── docs/screenshots/       pictures for this page, taken from the demo
 ├── skill/ai-gym-builder/   the skill itself
-│   ├── .claude-plugin/     plugin.json, the plugin's name, version and description
+│   ├── .claude-plugin/     plugin.json (the plugin's name, version and description) and icon.png
 │   ├── README.md           short plugin description for the plugin directory
 │   ├── SKILL.md            the coach's main instructions
 │   ├── references/         detailed guides the coach reads when it needs them

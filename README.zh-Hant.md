@@ -200,7 +200,7 @@ ai-gym-builder/
 ├── docs/demo/              線上示範頁（虛構使用者 Riley），由 tools/build_demo.py 產生
 ├── docs/screenshots/       本頁的截圖，取自示範頁
 ├── skill/ai-gym-builder/   技能本身
-│   ├── .claude-plugin/     plugin.json，外掛的名稱、版本和說明
+│   ├── .claude-plugin/     plugin.json（外掛的名稱、版本和說明）和 icon.png
 │   ├── README.md           給外掛目錄看的簡短外掛說明
 │   ├── SKILL.md            教練的主要指示
 │   ├── references/         教練需要時才讀的詳細指南

@@ -200,7 +200,7 @@ ai-gym-builder/
 ├── docs/demo/              在线演示页（虚构用户 Riley），由 tools/build_demo.py 生成
 ├── docs/screenshots/       本页的截图，取自演示页
 ├── skill/ai-gym-builder/   技能本身
-│   ├── .claude-plugin/     plugin.json，插件的名称、版本和说明
+│   ├── .claude-plugin/     plugin.json（插件的名称、版本和说明）和 icon.png
 │   ├── README.md           给插件目录看的简短插件说明
 │   ├── SKILL.md            教练的主要指令
 │   ├── references/         教练需要时才读的详细指南

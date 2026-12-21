@@ -10,5 +10,12 @@
   "homepage": "https://github.com/tomninjacheng/ai-gym-builder",
   "repository": "https://github.com/tomninjacheng/ai-gym-builder",
   "license": "MIT",
-  "keywords": ["fitness", "gym", "strength training", "workout tracker", "training plan"]
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "fitness",
+    "gym",
+    "strength training",
+    "workout tracker",
+    "training plan"
+  ]
 }
