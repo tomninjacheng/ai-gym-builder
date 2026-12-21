@@ -9,6 +9,7 @@ All notable changes to this project are listed here. Dates are in the format YYY
 - The README leads with the live tracker page: log sets, see progress and talk to the coach through notes it answers on the page. Setup is now five numbered steps for Claude, written for people new to AI tools, with a direct download link for the skill zip.
 - Onboarding asks one question per message with options to tap (Claude's option buttons where available, a short numbered list elsewhere). No more "Batch 1, 2, 3" labels shown to the user. The safety screen uses Yes / No / Not sure options.
 - The tracker has a first-open tour (skippable, reopened from the **?** button) showing how to log a set, read progress and message the coach, plus a one-minute RPE trainer with examples and a three-question quiz.
+- The time zone question moves from the plan review (Step 5) to check-in setup (Step 7), where the time is agreed, so the plan review asks one question again. Step 5 fills `checkins` with starting values that Step 7 confirms. Onboarding gives the real question count (up to 19, not about 15), and the wording in `SKILL.md`, `onboarding.md` and `scheduling.md` is tightened. Chinese copies updated to match.
 
 ### Removed
 

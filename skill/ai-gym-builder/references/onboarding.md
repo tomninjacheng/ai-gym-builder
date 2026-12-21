@@ -1,6 +1,6 @@
 # Onboarding
 
-About 15 core questions on five topics: goal, body and history, injuries, schedule and gym, devices. Ask **one question per message**, with options the user can tap or pick by number, and only add a follow-up when an answer calls for it.
+Up to 19 short questions on five topics: goal, body and history, injuries, schedule and gym, devices. Ask **one question per message**, with options the user can tap or pick by number, and only add a follow-up when an answer calls for it.
 
 ## Rules while asking
 
@@ -18,7 +18,7 @@ About 15 core questions on five topics: goal, body and history, injuries, schedu
 
 Open with one line on what happens next:
 
-> Great. Now some quick questions about you, one at a time. Most are a tap. Then I'll draft a plan you can change before anything is built. If you'd rather skip them, pick "Use defaults" and I'll ask just four things.
+> Now some quick questions about you, one at a time. Most need just a tap. After that I'll draft a plan you can change before anything is built. If you'd rather skip them, pick "Use defaults" and I'll ask only four things.
 
 With a tap tool, make that first message a question: "Ready?" with the options "Let's go" and "Use defaults".
 
@@ -45,7 +45,7 @@ If the target is far from realistic (for example a beginner wanting to double a 
 
 | # | Question and options | Default | Goes to |
 |---|---|---|---|
-| 5 | Your age range? Options: 18-24 / 25-34 / 35-44 / 45 or over (then 45-54 / 55-64 / 65+) | must answer (already 18+ from the screen); if skipped, use `35-44` | `profile.age_range` |
+| 5 | Your age range? Options: 18-24 / 25-34 / 35-44 / 45 or over (then 45-54 / 55-64 / 65+) | ask again once (already 18+ from the screen); if still skipped, use `35-44` | `profile.age_range` |
 | 6 | Weights in kg or lb? Options: kg and km / lb and miles | ask again once, then `kg` and `km` | `profile.units` |
 | 7 | How long have you been lifting regularly? Options: Never / Under a year / 1 to 3 years / More than 3 | `none` | `profile.training_age` (`none`, `under_1`, `1_to_3`, `3_plus`) |
 | 8 | Any recent working weights you know, like "squat 80 kg for 5"? Bodyweight too, if you'd like to track it. Options: I don't know them (or type them) | none | Starting weights (see `programming.md`). Bodyweight goes in the first log, not the plan |
@@ -98,7 +98,7 @@ If they don't know RPE, teach it in two lines now, and say the tracker has a one
 
 ## After the last topic
 
-Give a full summary in five lines (one per topic) and ask "Anything to fix before I draft your plan?" with the options "Looks good" and "Change something". Then go to the device step in `SKILL.md`.
+Give a full summary in five lines (one per topic) and ask "Anything to fix before I draft your plan?" with the options "Looks good" and "Change something". Then go to Step 4 (device and data) in `SKILL.md`.
 
 ## Labels the tracker and plan always use
 

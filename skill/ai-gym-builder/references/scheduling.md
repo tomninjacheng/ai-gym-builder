@@ -1,6 +1,6 @@
 # Scheduling the check-in
 
-The check-in is what turns a nice tracker into a coach: a scheduled run that reads the logs, adjusts the plan, and tells the user what changed and why. Every platform runs the same prompt (`assets/checkin-prompt.md`). Only the trigger, and whether the run can write back by itself, differ.
+The check-in is a scheduled run that reads the logs, adjusts the plan, and tells the user what changed and why. Every platform runs the same prompt (`assets/checkin-prompt.md`). Only the trigger, and whether the run can write back by itself, differ.
 
 Facts about plans and limits below were checked on 15 Dec 2026 and match `references/platforms.md`, which has the sources. They change often. Before promising anything, check the platform's own help page (linked in each section) and trust what the user's app actually shows over this file.
 
@@ -22,7 +22,7 @@ What the tracker and the skill say, by state:
 | `verified_at` set, cannot write back (calendar reminder) | "At 07:30 you get a reminder to send this to your coach." |
 | `last_run_at` older than the schedule allows (see below) | "Your last check-in ran on 14 Jan. It may have stopped. Tap to fix." |
 
-**Stale check.** With `when: "daily"` or `after_training_days`, a schedule is stale if `last_run_at` is more than 36 hours old. With `weekly`, more than 8 days. A stale schedule loses the "reviews at" promise until the next good run. Platforms pause tasks quietly (deleted chats, inactivity, plan changes), so this check matters.
+**Stale check.** With `when: "daily"` or `after_training_days`, a schedule is stale if `last_run_at` is more than 36 hours old. With `weekly`, more than 8 days. A stale schedule loses the "reviews at" promise until the next good run. Platforms can pause a task without telling the user (after a deleted chat, a long quiet spell or a plan change), and this check catches that.
 
 ## Pick a platform
 
@@ -47,7 +47,7 @@ Store the time zone as an IANA name (`Europe/London`), not an offset, so the run
 
 ## Setup steps (all platforms)
 
-1. Fill in the `{{...}}` fields at the top of the check-in prompt: where the plan and logs are, how to write back, the time and the "when" in words.
+1. Confirm the user's city (for the time zone) and the check-in time, one question per message. Then fill in the `{{...}}` fields at the top of the check-in prompt: where the plan and logs are, how to write back, the time and the "when" in words.
 2. Create the schedule (platform sections below). Name it "Gym check-in" so the user can find it.
 3. Save `checkins` in the plan with `verified_at: null`.
 4. **Test run.** Use the platform's "run now" if it has one. If not, schedule a one-off run five minutes from now with the same prompt. The prompt's Step 0 reads, writes `last_run_at`, reads it back, and only then sets `verified_at`.
