@@ -1,0 +1,15 @@
+{
+  "name": "tomninjacheng-plugins",
+  "description": "Plugins by tomninjacheng",
+  "owner": {
+    "name": "tomninjacheng",
+    "url": "https://github.com/tomninjacheng"
+  },
+  "plugins": [
+    {
+      "name": "ai-gym-builder",
+      "source": "./skill/ai-gym-builder",
+      "description": "A personal gym coach with a live tracker page, a strength plan with injury rules, and scheduled check-ins."
+    }
+  ]
+}

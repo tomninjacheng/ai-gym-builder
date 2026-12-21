@@ -1,0 +1,14 @@
+{
+  "name": "ai-gym-builder",
+  "displayName": "AI Gym Builder",
+  "version": "1.1.0",
+  "description": "A personal gym coach for adults who lift. It builds a live tracker page for logging sets and talking to the coach, writes a 4 to 8 week strength block with injury rules, and sets up check-ins that adjust the plan. No nutrition advice.",
+  "author": {
+    "name": "tomninjacheng",
+    "url": "https://github.com/tomninjacheng"
+  },
+  "homepage": "https://github.com/tomninjacheng/ai-gym-builder",
+  "repository": "https://github.com/tomninjacheng/ai-gym-builder",
+  "license": "MIT",
+  "keywords": ["fitness", "gym", "strength training", "workout tracker", "training plan"]
+}

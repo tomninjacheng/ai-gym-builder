@@ -121,6 +121,23 @@ cp -r ai-gym-builder/skill/ai-gym-builder ~/.claude/skills/
 
 启动 Claude Code，输入 `/ai-gym-builder`，或者直接说你想要一位健身教练。更多信息见 [Claude Code skills](https://code.claude.com/docs/en/skills)。
 
+### Claude Code，用插件安装
+
+这个 repo 也是一个插件市场（plugin marketplace）。在 Claude Code（2.1.275 版或更新）输入：
+
+```
+/plugin install ai-gym-builder --marketplace tomninjacheng/ai-gym-builder
+```
+
+或者在终端运行：
+
+```bash
+claude plugin marketplace add tomninjacheng/ai-gym-builder
+claude plugin install ai-gym-builder@tomninjacheng-plugins
+```
+
+用插件安装时，技能的命令是 `/ai-gym-builder:ai-gym-builder`。以后要更新到新版本，运行 `claude plugin update ai-gym-builder@tomninjacheng-plugins`。
+
 ## 手表和健康 App
 
 教练会按顺序尝试这些方式，并告诉你用的是哪一种：
@@ -176,12 +193,15 @@ ai-gym-builder/
 ├── DISCLAIMER.md           教练是什么、不是什么
 ├── CONTRIBUTING.md         怎么参与
 ├── LICENSE                 MIT
+├── .claude-plugin/         marketplace.json，让 Claude Code 能从这个 repo 安装插件
 ├── *.zh-Hant.md, *.zh-Hans.md  README 和 DISCLAIMER 的繁体与简体中文版
 ├── CHANGELOG.md            每个版本改了什么
 ├── SECURITY.md             怎么报告安全或隐私问题
 ├── docs/demo/              在线演示页（虚构用户 Riley），由 tools/build_demo.py 生成
 ├── docs/screenshots/       本页的截图，取自演示页
 ├── skill/ai-gym-builder/   技能本身
+│   ├── .claude-plugin/     plugin.json，插件的名称、版本和说明
+│   ├── README.md           给插件目录看的简短插件说明
 │   ├── SKILL.md            教练的主要指令
 │   ├── references/         教练需要时才读的详细指南
 │   ├── assets/             记录页模板、示例训练计划、定期回顾和 Garmin 同步提示词

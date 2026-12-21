@@ -4,6 +4,10 @@ All notable changes to this project are listed here. Dates are in the format YYY
 
 ## [Unreleased]
 
+### Added
+
+- The skill folder is now a Claude plugin (plugin version 1.1.0). `skill/ai-gym-builder/.claude-plugin/plugin.json` holds its name, version and description, and a short `README.md` in the same folder says what the plugin stores and runs. `.claude-plugin/marketplace.json` at the repo root lets Claude Code install it with `/plugin install ai-gym-builder --marketplace tomninjacheng/ai-gym-builder`. Raise `version` in `plugin.json` with every release.
+
 ### Changed
 
 - The README leads with the live tracker page: log sets, see progress and talk to the coach through notes it answers on the page. Setup is now five numbered steps for Claude, written for people new to AI tools, with a direct download link for the skill zip.

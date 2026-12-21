@@ -121,6 +121,23 @@ cp -r ai-gym-builder/skill/ai-gym-builder ~/.claude/skills/
 
 啟動 Claude Code，輸入 `/ai-gym-builder`，或直接說你想要一位健身教練。更多資訊見 [Claude Code skills](https://code.claude.com/docs/en/skills)。
 
+### Claude Code，用外掛安裝
+
+這個 repo 也是一個外掛市集（plugin marketplace）。在 Claude Code（2.1.275 版或更新）輸入：
+
+```
+/plugin install ai-gym-builder --marketplace tomninjacheng/ai-gym-builder
+```
+
+或在終端機執行：
+
+```bash
+claude plugin marketplace add tomninjacheng/ai-gym-builder
+claude plugin install ai-gym-builder@tomninjacheng-plugins
+```
+
+用外掛安裝時，技能的指令是 `/ai-gym-builder:ai-gym-builder`。之後要更新到新版本，執行 `claude plugin update ai-gym-builder@tomninjacheng-plugins`。
+
 ## 手錶和健康 App
 
 教練會依序嘗試這些方式，並告訴你選了哪一個：
@@ -176,12 +193,15 @@ ai-gym-builder/
 ├── DISCLAIMER.md           教練是什麼、不是什麼
 ├── CONTRIBUTING.md         怎麼幫忙
 ├── LICENSE                 MIT
+├── .claude-plugin/         marketplace.json，讓 Claude Code 能從這個 repo 安裝外掛
 ├── *.zh-Hant.md, *.zh-Hans.md  README 和 DISCLAIMER 的繁體與簡體中文版
 ├── CHANGELOG.md            每個版本改了什麼
 ├── SECURITY.md             怎麼回報安全或隱私問題
 ├── docs/demo/              線上示範頁（虛構使用者 Riley），由 tools/build_demo.py 產生
 ├── docs/screenshots/       本頁的截圖，取自示範頁
 ├── skill/ai-gym-builder/   技能本身
+│   ├── .claude-plugin/     plugin.json，外掛的名稱、版本和說明
+│   ├── README.md           給外掛目錄看的簡短外掛說明
 │   ├── SKILL.md            教練的主要指示
 │   ├── references/         教練需要時才讀的詳細指南
 │   ├── assets/             紀錄頁範本、範例課表、定期回顧和 Garmin 同步提示詞
