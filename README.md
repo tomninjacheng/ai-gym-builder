@@ -90,11 +90,11 @@ Plans, prices and features change often, so the skill checks what your Claude ap
 
 1. **Disclaimer.** You read a short disclaimer and type "I agree". The coach asks nothing personal until you do.
 2. **Safety check.** A few yes or no health questions. If you're under 18, or you say yes to a warning sign like chest pain, the coach stops and tells you who to see instead.
-3. **About you.** About 15 quick questions, one at a time. You can tap an answer or type your own. They cover your goal, experience, schedule, gym, injuries and units (kg or lb, km or miles). Short on time? Say "use defaults" and you only answer four.
+3. **About you.** Up to 19 quick questions, one at a time. You can tap an answer or type your own. They cover your goal, experience, schedule, gym, injuries and units (kg or lb, km or miles). Short on time? Say "use defaults" and you only answer four.
 4. **Your watch or health app.** If Claude can read it, the coach looks at your last few weeks. If not, you log by hand.
 5. **Your plan.** The coach shows you week 1 and an outline of the whole block in chat. Change anything you like before it builds the tracker.
 6. **Your tracker page.** The coach builds your page. Open it, take the short tour (or skip it), and log one test set to make sure saving works.
-7. **Check-ins.** You pick a time. The coach schedules a check-in and runs it once as a test. It only tells you "your coach reviews this at 07:30" once that test has worked.
+7. **Check-ins.** You tell the coach your city and pick a time. The coach schedules a check-in and runs it once as a test. It only tells you "your coach reviews this at 07:30" once that test has worked.
 8. **Hand-off card.** A short summary of where your tracker is, when the coach checks in, what to do if something hurts, and how to change the plan.
 
 From then on, you train and log, and the check-ins keep your plan moving. Every 4 to 8 weeks the coach suggests your next block, and nothing changes until you approve it.

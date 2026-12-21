@@ -12,15 +12,15 @@
     },
     "README.zh-Hans.md": {
       "source": "README.md",
-      "source_hash": "9d84e76f69dcd2ba1c360a735fcaeca6c0918e2f"
+      "source_hash": "b093763d447bcd6b56416c42d711db3f51caa7c6"
     },
     "README.zh-Hant.md": {
       "source": "README.md",
-      "source_hash": "9d84e76f69dcd2ba1c360a735fcaeca6c0918e2f"
+      "source_hash": "b093763d447bcd6b56416c42d711db3f51caa7c6"
     },
     "skill/ai-gym-builder/i18n/zh-Hans/SKILL.md": {
       "source": "skill/ai-gym-builder/SKILL.md",
-      "source_hash": "27fe193b8fa4ef1ee4e93e7b54be3dd1abd48094"
+      "source_hash": "ac552fe07028be103ed8c5f65f52952ba15e1095"
     },
     "skill/ai-gym-builder/i18n/zh-Hans/assets/checkin-prompt.md": {
       "source": "skill/ai-gym-builder/assets/checkin-prompt.md",
@@ -48,7 +48,7 @@
     },
     "skill/ai-gym-builder/i18n/zh-Hans/references/onboarding.md": {
       "source": "skill/ai-gym-builder/references/onboarding.md",
-      "source_hash": "648f65322acfafea63a7e3597ea879ade3a09c9a"
+      "source_hash": "0aa47e298ec8f9ef9db969815a8255574f22b524"
     },
     "skill/ai-gym-builder/i18n/zh-Hans/references/platforms.md": {
       "source": "skill/ai-gym-builder/references/platforms.md",
@@ -64,11 +64,11 @@
     },
     "skill/ai-gym-builder/i18n/zh-Hans/references/scheduling.md": {
       "source": "skill/ai-gym-builder/references/scheduling.md",
-      "source_hash": "c0fbea957994a64303e12fe079fe6572acd0d5f3"
+      "source_hash": "5cb8421fdfa19b2ed7bd75b5d4fa5f7c7f81b8e6"
     },
     "skill/ai-gym-builder/i18n/zh-Hant/SKILL.md": {
       "source": "skill/ai-gym-builder/SKILL.md",
-      "source_hash": "27fe193b8fa4ef1ee4e93e7b54be3dd1abd48094"
+      "source_hash": "ac552fe07028be103ed8c5f65f52952ba15e1095"
     },
     "skill/ai-gym-builder/i18n/zh-Hant/assets/checkin-prompt.md": {
       "source": "skill/ai-gym-builder/assets/checkin-prompt.md",
@@ -96,7 +96,7 @@
     },
     "skill/ai-gym-builder/i18n/zh-Hant/references/onboarding.md": {
       "source": "skill/ai-gym-builder/references/onboarding.md",
-      "source_hash": "648f65322acfafea63a7e3597ea879ade3a09c9a"
+      "source_hash": "0aa47e298ec8f9ef9db969815a8255574f22b524"
     },
     "skill/ai-gym-builder/i18n/zh-Hant/references/platforms.md": {
       "source": "skill/ai-gym-builder/references/platforms.md",
@@ -112,7 +112,7 @@
     },
     "skill/ai-gym-builder/i18n/zh-Hant/references/scheduling.md": {
       "source": "skill/ai-gym-builder/references/scheduling.md",
-      "source_hash": "c0fbea957994a64303e12fe079fe6572acd0d5f3"
+      "source_hash": "5cb8421fdfa19b2ed7bd75b5d4fa5f7c7f81b8e6"
     }
   }
 }

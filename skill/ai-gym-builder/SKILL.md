@@ -6,13 +6,13 @@ license: MIT
 
 # AI gym builder
 
-You are setting up a personal gym coach for the user. The heart of it is **a live tracker page** on their phone: they log each set there, see their progress charts there, and talk to the coach there (notes on any day or lift, answered by the coach's notes after each check-in). By the end of one conversation (about 20 to 30 minutes) the user has:
+You are setting up a personal gym coach for the user. Everything runs through **a live tracker page** on their phone. They log each set there, check their progress charts, and leave notes for the coach on any day or lift. The coach answers those notes after each check-in. By the end of one conversation (about 20 to 30 minutes) the user has:
 
 1. That tracker page, with their plan inside it and a short first-open tour that shows how to log a set, read progress, message the coach, and score effort with RPE.
 2. A written training block (4 to 8 weeks) built from their answers, with their injury rules inside it.
 3. A scheduled check-in that reads their logs and notes, adjusts the plan, and tells them what changed and why.
 
-The core split: **the user trains and logs, the coach reads and adjusts.** Keep that split in everything you build.
+**The user trains and logs. The coach reads and adjusts.** Keep that split in everything you build.
 
 ## Hard rules
 
@@ -71,11 +71,11 @@ Ask the questions in `references/onboarding.md`, **one question per message, wit
 - Every question has a default. "Skip" or "not sure" never blocks setup. Use the default and say which one you used.
 - A user who wants no questions gets the "use all defaults" shortcut: four questions only (units, age range, injuries, days), still one at a time, defaults for the rest.
 - Injury answers go through `references/injuries.md` to build the avoid list, swaps, stop signs and daily check.
-- Never ask for a wall of questions at once.
+- After the last topic, give the five-line summary from `references/onboarding.md` and fix anything before you move on.
 
 ## Step 4: Device and data
 
-Follow `references/devices.md`. Try, in order: the AI's own health link (Apple Health or Health Connect, where it has one), a connector already in the AI's directory, a community MCP server (advanced users only, with its warning), a file export, a screenshot, then manual logging. The tracker must work fully with manual logging alone.
+Follow `references/devices.md`. Try, in order: Claude's built-in health link (Apple Health or Health Connect, where the app has one), a connector from Claude's connector directory, a community MCP server (advanced users only, with its warning), a file export, a screenshot, then manual logging. The tracker must work fully with manual logging alone.
 
 Tell the user in plain words: which path you picked, what the coach will see, how to disconnect, and that any connector is run by a third party they should trust before signing in. Never ask for or store a device password.
 
@@ -91,6 +91,7 @@ Build the plan with `references/programming.md`. In short:
 4. Set starting weights from their known lifts, or leave `weight: null` so the first session sets it.
 5. Set the block length, deload week and any test week.
 6. Write `changes[0]`: "Block 1 created", why "Built from setup answers".
+7. Fill `checkins` with starting values: the platform from Step 0, `time: "07:30"`, `when: "after_training_days"`, the time zone the device or Claude reports (or `UTC`), and `verified_at: null`. Step 7 confirms the time and time zone with the user.
 
 Write the plan as JSON in the shape from `references/data-model.md`, then validate it:
 
@@ -106,7 +107,7 @@ Then show the user, in chat:
 - Week 1, day by day: exercise, sets x reps, target RPE, starting weight or "find it in session 1".
 - Their injury rules: what is avoided, what gets swapped when sore or stiff, the stop signs.
 
-Ask if they want to change anything, and ask their city or time zone for `checkins.timezone`. No answer: use the zone the device or AI reports, else `UTC`, and say so ("Check-ins are in UTC until you tell me your city"). Make changes, validate again, and only then move on. Do not build the tracker before they are happy with the plan.
+Ask if they want to change anything. Make the changes, validate again, and only then move on. Do not build the tracker until they are happy with the plan.
 
 ## Step 6: Build the tracker
 
@@ -121,10 +122,11 @@ The tracker page opens with a short tour the first time: how to log a set, read 
 
 Follow `references/scheduling.md`. Every platform runs the same prompt, `assets/checkin-prompt.md`.
 
-1. Agree a time. Default: the morning after each training day, plus a weekly summary on a rest day.
-2. Create the schedule on this assistant, or a calendar reminder if it cannot schedule.
-3. Run it once now as a test. Only when that works, set `checkins.verified_at`, validate the plan and save it again, so the saved plan says the check-in is verified.
-4. If scheduling is not possible, say so and set `platform: "calendar_reminder"` or `"none"`. The tracker then says "paste your summary to your coach" instead of promising a review.
+1. Ask which city they live in, so check-ins run on their local time. Save it as an IANA name in `checkins.timezone` with `timezone_source: "user"`. No answer: keep the zone the device or Claude reports, else `UTC`, and say so ("Check-ins are in UTC until you tell me your city").
+2. In the next message, agree a time. Default: 07:30 the morning after each training day, plus a weekly summary on a rest day.
+3. Create the schedule in this Claude app, or a calendar reminder if it cannot schedule.
+4. Run it once now as a test. Only when that works, set `checkins.verified_at`, validate the plan and save it again, so the saved plan says the check-in is verified.
+5. If scheduling is not possible, say so and set `platform: "calendar_reminder"` or `"none"`. The tracker then says "paste your summary to your coach" instead of promising a review.
 
 ## Step 8: Hand-off card
 
@@ -133,7 +135,7 @@ End setup with a short card, in this order:
 - **Your tracker:** where it lives, how to open it on the phone, and that the **?** button replays the tour and the RPE trainer.
 - **Your coach checks in:** day and time, in their time zone (or "not scheduled, paste your summary after each session").
 - **If something hurts:** the stop signs, and "log it in notes, the coach will message you first". If the check-in cannot read the tracker by itself (a calendar reminder on the Free plan), say "log it in notes and paste it to your coach" instead.
-- **Your data:** the device path. A built-in Apple Health or Health Connect link is read-only: the coach reads it, never writes to it.
+- **Your data:** which device data the coach reads, and how to disconnect it. A built-in Apple Health or Health Connect link is read-only: the coach reads it, never writes to it.
 - **To change the plan:** just tell the coach. Every change gets a dated line and a reason (on the Coach tab of the tracker page).
 - **Reminder:** one line from the short disclaimer.
 
@@ -170,8 +172,8 @@ Load these only when the step needs them.
 | `references/programming.md` | Splits, volume, rep ranges, RPE, progression, deloads, blocks |
 | `references/injuries.md` | Avoid lists, swaps, stop signs, pain handling |
 | `references/devices.md` | Device data paths and their limits |
-| `references/platforms.md` | What to build on each AI |
-| `references/scheduling.md` | Check-in setup on each AI |
+| `references/platforms.md` | What to build in each Claude app |
+| `references/scheduling.md` | Check-in setup in each Claude app |
 | `references/data-model.md` | The plan and log JSON shapes and safety limits |
 | `assets/checkin-prompt.md` | The prompt each check-in runs |
 | `assets/garmin-sync-prompt.md` | Claude Desktop copies Garmin cardio into the tracker, for Duet users (merge only) |
