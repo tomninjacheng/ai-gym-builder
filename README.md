@@ -119,6 +119,23 @@ cp -r ai-gym-builder/skill/ai-gym-builder ~/.claude/skills/
 
 Start Claude Code and type `/ai-gym-builder`, or just ask for a gym coach. See [Claude Code skills](https://code.claude.com/docs/en/skills) for more.
 
+### Claude Code, as a plugin
+
+This repo is also a plugin marketplace. In Claude Code (version 2.1.275 or later), type:
+
+```
+/plugin install ai-gym-builder --marketplace tomninjacheng/ai-gym-builder
+```
+
+Or from your shell:
+
+```bash
+claude plugin marketplace add tomninjacheng/ai-gym-builder
+claude plugin install ai-gym-builder@tomninjacheng-plugins
+```
+
+As a plugin, the skill runs as `/ai-gym-builder:ai-gym-builder`. To get a newer version later, run `claude plugin update ai-gym-builder@tomninjacheng-plugins`.
+
 ## Watches and health apps
 
 The coach tries these in order and tells you which one it picked:
@@ -174,12 +191,15 @@ ai-gym-builder/
 ├── DISCLAIMER.md           what the coach is and is not
 ├── CONTRIBUTING.md         how to help
 ├── LICENSE                 MIT
+├── .claude-plugin/         marketplace.json, so Claude Code can install the plugin from this repo
 ├── *.zh-Hant.md, *.zh-Hans.md  README and DISCLAIMER in Traditional and Simplified Chinese
 ├── CHANGELOG.md            what changed in each version
 ├── SECURITY.md             how to report a security or privacy problem
 ├── docs/demo/              the live demo page (made-up user Riley), built by tools/build_demo.py
 ├── docs/screenshots/       pictures for this page, taken from the demo
 ├── skill/ai-gym-builder/   the skill itself
+│   ├── .claude-plugin/     plugin.json (the plugin's name, version and description) and icon.png
+│   ├── README.md           short plugin description for the plugin directory
 │   ├── SKILL.md            the coach's main instructions
 │   ├── references/         detailed guides the coach reads when it needs them
 │   ├── assets/             tracker template, example plan, check-in and Garmin sync prompts
