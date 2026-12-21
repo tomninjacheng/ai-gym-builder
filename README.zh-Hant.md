@@ -238,6 +238,6 @@ python3 docs/screenshots/capture.py
 
 ## 參與貢獻與授權
 
-歡迎幫忙，特別是教練、物理治療師，以及在不同 Claude App 和方案上使用的人。也歡迎母語者幫忙改進中文用語。請從 [CONTRIBUTING.md](CONTRIBUTING.md) 開始。
+歡迎幫忙，特別是教練、物理治療師，以及在不同 Claude App 和方案上使用的人。請從 [CONTRIBUTING.md](CONTRIBUTING.md) 開始。
 
 以 [MIT 授權](LICENSE)釋出。
