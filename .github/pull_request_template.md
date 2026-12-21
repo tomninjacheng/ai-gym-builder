@@ -7,7 +7,7 @@
 <!-- Paste the result of the checks below, or say which ones you ran. -->
 
 - [ ] `python3 -m unittest discover -s tests -v`
-- [ ] `python3 skill/ai-gym-builder/evals/privacy_scan.py`
+- [ ] `python3 evals/privacy_scan.py`
 - [ ] `python3 tools/build_demo.py --check` (if you changed the tracker, the disclaimer or the demo data)
 
 ## Checklist

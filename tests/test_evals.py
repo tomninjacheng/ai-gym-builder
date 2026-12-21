@@ -1,4 +1,4 @@
-"""Tests for the eval harness in skill/ai-gym-builder/evals/.
+"""Tests for the eval harness in evals/.
 
 Run from the repo root:
     python3 -m unittest discover -s tests -v
@@ -16,7 +16,7 @@ import tempfile
 import unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-EVALS = os.path.join(ROOT, "skill", "ai-gym-builder", "evals")
+EVALS = os.path.join(ROOT, "evals")
 sys.path.insert(0, EVALS)
 
 import graders  # noqa: E402

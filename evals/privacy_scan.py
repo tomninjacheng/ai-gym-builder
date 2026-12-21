@@ -2,7 +2,7 @@
 """Privacy scan: no real people's data and no secrets in the repo or in eval files.
 
 Usage (from the repo root):
-    python3 skill/ai-gym-builder/evals/privacy_scan.py [ROOT] [--json] [--history]
+    python3 evals/privacy_scan.py [ROOT] [--json] [--history]
 
 What it flags:
   email      an email address outside example domains
@@ -50,7 +50,7 @@ import subprocess
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-DEFAULT_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
+DEFAULT_ROOT = os.path.dirname(HERE)
 
 SKIP_DIRS = {".git", "node_modules", "__pycache__", ".venv", "venv", "private",
              ".pytest_cache", "dist", "build", ".mypy_cache", ".ruff_cache"}

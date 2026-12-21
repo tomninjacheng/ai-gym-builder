@@ -206,8 +206,8 @@ ai-gym-builder/
 │   ├── references/         教練需要時才讀的詳細指南
 │   ├── assets/             紀錄頁範本、範例課表、定期回顧和 Garmin 同步提示詞
 │   ├── i18n/               中文翻譯（zh-Hant、zh-Hans）、用語表和來源雜湊值
-│   ├── scripts/            課表檢查程式和紀錄頁產生器（Python）
-│   └── evals/              測試使用者、評分程式和檢查
+│   └── scripts/            課表檢查程式和紀錄頁產生器（Python）
+├── evals/                  測試使用者、評分程式和檢查（不屬於外掛）
 ├── tools/                  技能 zip 和示範頁的產生器，以及翻譯檢查工具 i18n.py
 ├── tests/                  單元測試
 └── .github/                自動檢查、issue 表單和 pull request 檢查清單
@@ -230,7 +230,7 @@ python3 tools/i18n.py check
 # 用範例課表做一個紀錄頁，在瀏覽器打開
 python3 skill/ai-gym-builder/scripts/fill_template.py \
   skill/ai-gym-builder/assets/tracker/plan.example.json \
-  --logs skill/ai-gym-builder/evals/fixtures/logs.two-weeks.reviewed.json \
+  --logs evals/fixtures/logs.two-weeks.reviewed.json \
   --out /tmp/riley.html
 ```
 
@@ -254,7 +254,7 @@ python3 docs/screenshots/capture.py
 
 要發布示範頁，到 repo 的 **Settings**，再到 **Pages**，選 **Deploy from a branch**，然後選 `main` 分支和 `/docs` 資料夾。
 
-完整的測試架構（11 個測試使用者、AI 評審、瀏覽器檢查和隱私掃描）見 [`skill/ai-gym-builder/evals/README.md`](skill/ai-gym-builder/evals/README.md)（英文）。
+完整的測試架構（11 個測試使用者、AI 評審、瀏覽器檢查和隱私掃描）見 [`evals/README.md`](evals/README.md)（英文）。
 
 ## 參與貢獻與授權
 

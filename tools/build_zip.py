@@ -9,8 +9,8 @@ Usage, from the repo root:
 
 It holds the skill folder (SKILL.md, references/, assets/, scripts/, i18n/)
 inside one top-level ai-gym-builder/ folder, which is what Claude's skill
-upload expects. evals/, caches and hidden files are left out: users do not
-need them.
+upload expects. Caches, hidden files and any stray evals/ folder are left
+out: users do not need them.
 """
 
 import os

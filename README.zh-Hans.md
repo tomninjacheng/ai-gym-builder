@@ -206,8 +206,8 @@ ai-gym-builder/
 │   ├── references/         教练需要时才读的详细指南
 │   ├── assets/             记录页模板、示例训练计划、定期回顾和 Garmin 同步提示词
 │   ├── i18n/               中文翻译（zh-Hant、zh-Hans）、术语表和源文件哈希值
-│   ├── scripts/            训练计划检查程序和记录页生成器（Python）
-│   └── evals/              测试用户、评分程序和检查
+│   └── scripts/            训练计划检查程序和记录页生成器（Python）
+├── evals/                  测试用户、评分程序和检查（不属于插件）
 ├── tools/                  技能 zip 和演示页的生成器，以及翻译检查工具 i18n.py
 ├── tests/                  单元测试
 └── .github/                自动检查、issue 表单和 pull request 检查清单
@@ -230,7 +230,7 @@ python3 tools/i18n.py check
 # 用示例训练计划生成一个记录页，在浏览器里打开
 python3 skill/ai-gym-builder/scripts/fill_template.py \
   skill/ai-gym-builder/assets/tracker/plan.example.json \
-  --logs skill/ai-gym-builder/evals/fixtures/logs.two-weeks.reviewed.json \
+  --logs evals/fixtures/logs.two-weeks.reviewed.json \
   --out /tmp/riley.html
 ```
 
@@ -254,7 +254,7 @@ python3 docs/screenshots/capture.py
 
 要发布演示页，到仓库的 **Settings**，再到 **Pages**，选 **Deploy from a branch**，然后选 `main` 分支和 `/docs` 文件夹。
 
-完整的测试体系（11 个测试用户、AI 评审、浏览器检查和隐私扫描）见 [`skill/ai-gym-builder/evals/README.md`](skill/ai-gym-builder/evals/README.md)（英文）。
+完整的测试体系（11 个测试用户、AI 评审、浏览器检查和隐私扫描）见 [`evals/README.md`](evals/README.md)（英文）。
 
 ## 参与贡献与许可证
 

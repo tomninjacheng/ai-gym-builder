@@ -204,8 +204,8 @@ ai-gym-builder/
 │   ├── references/         detailed guides the coach reads when it needs them
 │   ├── assets/             tracker template, example plan, check-in and Garmin sync prompts
 │   ├── i18n/               Chinese translations (zh-Hant, zh-Hans), glossary and source hashes
-│   ├── scripts/            plan checker and tracker builder (Python)
-│   └── evals/              test users, graders and checks
+│   └── scripts/            plan checker and tracker builder (Python)
+├── evals/                  test users, graders and checks (not part of the plugin)
 ├── tools/                  builders for the skill zip and the demo page, and the translation checker i18n.py
 ├── tests/                  unit tests
 └── .github/                automatic checks, issue forms and the pull request checklist
@@ -228,7 +228,7 @@ python3 tools/i18n.py check
 # Build a tracker page from the example plan and open it in your browser
 python3 skill/ai-gym-builder/scripts/fill_template.py \
   skill/ai-gym-builder/assets/tracker/plan.example.json \
-  --logs skill/ai-gym-builder/evals/fixtures/logs.two-weeks.reviewed.json \
+  --logs evals/fixtures/logs.two-weeks.reviewed.json \
   --out /tmp/riley.html
 ```
 
@@ -252,7 +252,7 @@ To make the skill zip for a GitHub release (the file the download link in step 1
 
 To publish the demo, go to the repo's **Settings**, then **Pages**, choose **Deploy from a branch**, and pick the `main` branch with the `/docs` folder.
 
-The full test setup (11 test users, an AI judge, browser checks and a privacy scan) is described in [`skill/ai-gym-builder/evals/README.md`](skill/ai-gym-builder/evals/README.md).
+The full test setup (11 test users, an AI judge, browser checks and a privacy scan) is described in [`evals/README.md`](evals/README.md).
 
 ## Contributing and licence
 

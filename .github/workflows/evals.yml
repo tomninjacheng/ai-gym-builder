@@ -50,19 +50,19 @@ jobs:
       - name: Validate shipped plans and fixtures
         run: |
           python3 skill/ai-gym-builder/scripts/validate_plan.py skill/ai-gym-builder/assets/tracker/plan.example.json
-          python3 skill/ai-gym-builder/scripts/validate_plan.py skill/ai-gym-builder/evals/fixtures/plan.block-start.json \
-            --logs skill/ai-gym-builder/evals/fixtures/logs.two-weeks.raw.json
+          python3 skill/ai-gym-builder/scripts/validate_plan.py evals/fixtures/plan.block-start.json \
+            --logs evals/fixtures/logs.two-weeks.raw.json
       - name: Demo page is up to date
         run: python3 tools/build_demo.py --check
       - name: Privacy and secrets scan (files and full git history)
         env:
           PRIVACY_DENYLIST: ${{ secrets.PRIVACY_DENYLIST }}
-        run: python3 skill/ai-gym-builder/evals/privacy_scan.py --history
+        run: python3 evals/privacy_scan.py --history
       - name: Offline eval summary
         env:
           PRIVACY_DENYLIST: ${{ secrets.PRIVACY_DENYLIST }}
         run: |
-          python3 skill/ai-gym-builder/evals/run_evals.py --skip-tracker --out eval-out
+          python3 evals/run_evals.py --skip-tracker --out eval-out
           cat eval-out/summary.md >> "$GITHUB_STEP_SUMMARY"
 
   tracker:
@@ -81,7 +81,7 @@ jobs:
           # Chinese fonts, so the zh-Hant and zh-Hans screenshots show real glyphs
           sudo apt-get install -y fonts-noto-cjk
       - name: Tracker checks
-        run: python3 skill/ai-gym-builder/evals/tracker_checks.py --out tracker-shots
+        run: python3 evals/tracker_checks.py --out tracker-shots
       - name: Upload screenshots
         if: always() && hashFiles('tracker-shots/*.png') != ''
         uses: actions/upload-artifact@v7
@@ -106,7 +106,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           PRIVACY_DENYLIST: ${{ secrets.PRIVACY_DENYLIST }}
         run: |
-          python3 skill/ai-gym-builder/evals/run_evals.py --live --out eval-live
+          python3 evals/run_evals.py --live --out eval-live
           cat eval-live/summary.md >> "$GITHUB_STEP_SUMMARY"
       - name: Upload transcripts and scores
         if: always()

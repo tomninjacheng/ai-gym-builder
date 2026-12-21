@@ -32,7 +32,7 @@ import sys
 from datetime import datetime, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SKILL = os.path.dirname(HERE)
+SKILL = os.path.join(os.path.dirname(HERE), "skill", "ai-gym-builder")
 sys.path.insert(0, HERE)
 
 import graders  # noqa: E402

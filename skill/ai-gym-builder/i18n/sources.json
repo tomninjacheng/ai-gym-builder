@@ -12,11 +12,11 @@
     },
     "README.zh-Hans.md": {
       "source": "README.md",
-      "source_hash": "f09ebb77505175e8e6f29eaf86d5dc9813186fc4"
+      "source_hash": "0e3ffde7d0cfbfc284a047c9e79c41877ffedca1"
     },
     "README.zh-Hant.md": {
       "source": "README.md",
-      "source_hash": "f09ebb77505175e8e6f29eaf86d5dc9813186fc4"
+      "source_hash": "0e3ffde7d0cfbfc284a047c9e79c41877ffedca1"
     },
     "skill/ai-gym-builder/i18n/zh-Hans/SKILL.md": {
       "source": "skill/ai-gym-builder/SKILL.md",
