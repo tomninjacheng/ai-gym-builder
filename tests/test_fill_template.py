@@ -22,7 +22,7 @@ import fill_template as ft  # noqa: E402
 
 EXAMPLE_PLAN = os.path.join(SKILL, "assets", "tracker", "plan.example.json")
 TEMPLATE = os.path.join(SKILL, "assets", "tracker", "index.html")
-LOGS = os.path.join(SKILL, "evals", "fixtures", "logs.two-weeks.reviewed.json")
+LOGS = os.path.join(ROOT, "evals", "fixtures", "logs.two-weeks.reviewed.json")
 
 
 def load(path):

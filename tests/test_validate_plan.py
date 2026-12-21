@@ -20,7 +20,7 @@ sys.path.insert(0, os.path.join(SKILL, "scripts"))
 import validate_plan as vp  # noqa: E402
 
 EXAMPLE_PLAN = os.path.join(SKILL, "assets", "tracker", "plan.example.json")
-FIXTURES = os.path.join(SKILL, "evals", "fixtures")
+FIXTURES = os.path.join(ROOT, "evals", "fixtures")
 EM_DASH = chr(0x2014)
 
 

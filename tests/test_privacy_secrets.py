@@ -1,4 +1,4 @@
-"""Tests for the secrets layer of skill/ai-gym-builder/evals/privacy_scan.py.
+"""Tests for the secrets layer of evals/privacy_scan.py.
 
 Run from the repo root:
     python3 -m unittest discover -s tests -v
@@ -17,7 +17,7 @@ import unittest
 from contextlib import redirect_stderr, redirect_stdout
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.insert(0, os.path.join(ROOT, "skill", "ai-gym-builder", "evals"))
+sys.path.insert(0, os.path.join(ROOT, "evals"))
 
 import privacy_scan  # noqa: E402
 

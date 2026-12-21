@@ -62,7 +62,7 @@ import threading
 from datetime import datetime
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SKILL = os.path.dirname(HERE)
+SKILL = os.path.join(os.path.dirname(HERE), "skill", "ai-gym-builder")
 DEFAULT_PAGE = os.path.join(SKILL, "assets", "tracker", "index.html")
 DEFAULT_DATE = "2027-01-18"
 PHONE = {"width": 390, "height": 844}

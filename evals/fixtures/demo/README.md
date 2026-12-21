@@ -21,13 +21,13 @@ Rebuild and check:
 
 ```
 python3 make_demo.py
-python3 ../../../scripts/validate_plan.py plan.demo.json --logs logs.demo.json
+python3 ../../../skill/ai-gym-builder/scripts/validate_plan.py plan.demo.json --logs logs.demo.json
 ```
 
 See it in the tracker:
 
 ```
-python3 ../../../scripts/fill_template.py plan.demo.json --logs logs.demo.json --today 2027-05-03 --out /tmp/demo/index.html
+python3 ../../../skill/ai-gym-builder/scripts/fill_template.py plan.demo.json --logs logs.demo.json --today 2027-05-03 --out /tmp/demo/index.html
 ```
 
 Then double-click `/tmp/demo/index.html`. `--today` pins the page to Monday 3 May, the day after the last log, so it opens as Riley would see it. Add `?today=YYYY-MM-DD` to the address to look at another day.

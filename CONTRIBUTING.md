@@ -58,11 +58,11 @@ python3 -m unittest discover -s tests -v
 
 # Every shipped plan must pass the validator
 python3 skill/ai-gym-builder/scripts/validate_plan.py skill/ai-gym-builder/assets/tracker/plan.example.json
-python3 skill/ai-gym-builder/scripts/validate_plan.py skill/ai-gym-builder/evals/fixtures/plan.block-start.json \
-  --logs skill/ai-gym-builder/evals/fixtures/logs.two-weeks.raw.json
+python3 skill/ai-gym-builder/scripts/validate_plan.py evals/fixtures/plan.block-start.json \
+  --logs evals/fixtures/logs.two-weeks.raw.json
 
 # No personal data, API keys or tokens in the repo (add --history to scan every past commit)
-python3 skill/ai-gym-builder/evals/privacy_scan.py
+python3 evals/privacy_scan.py
 
 # Generated files are up to date
 python3 tools/build_demo.py --check
@@ -79,14 +79,14 @@ If you change the tracker page (`skill/ai-gym-builder/assets/tracker/index.html`
 ```bash
 pip install playwright
 python3 -m playwright install chromium
-python3 skill/ai-gym-builder/evals/tracker_checks.py
+python3 evals/tracker_checks.py
 ```
 
 They check that the page loads with no errors, a set can be logged and survives a refresh, and that dark mode, phone width and reduced motion all work.
 
 ### Live checks with an AI
 
-The full evals run 12 made-up users through the skill with a real AI and score the results. They call the Claude API, so they cost money and are only run by hand. See [`evals/README.md`](skill/ai-gym-builder/evals/README.md).
+The full evals run 12 made-up users through the skill with a real AI and score the results. They call the Claude API, so they cost money and are only run by hand. See [`evals/README.md`](evals/README.md).
 
 ## Screenshots
 
@@ -97,7 +97,7 @@ pip install playwright
 python3 -m playwright install chromium
 python3 skill/ai-gym-builder/scripts/fill_template.py \
   skill/ai-gym-builder/assets/tracker/plan.example.json \
-  --logs skill/ai-gym-builder/evals/fixtures/logs.two-weeks.reviewed.json \
+  --logs evals/fixtures/logs.two-weeks.reviewed.json \
   --out /tmp/riley.html
 python3 docs/screenshots/capture.py /tmp/riley.html
 ```

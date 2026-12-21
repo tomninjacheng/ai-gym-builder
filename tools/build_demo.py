@@ -2,7 +2,7 @@
 """Build docs/demo/index.html, the live demo of the tracker.
 
 The demo is the tracker template filled with Riley's 11 weeks of made-up data
-(skill/ai-gym-builder/evals/fixtures/demo/). It opens on Monday 3 May 2027,
+(evals/fixtures/demo/). It opens on Monday 3 May 2027,
 the day after the last log, so it looks the same on every visit. Riley is not
 a real person.
 
@@ -28,7 +28,7 @@ sys.path.insert(0, os.path.join(SKILL, "scripts"))
 import fill_template as ft  # noqa: E402
 import validate_plan as vp  # noqa: E402
 
-DEMO = os.path.join(SKILL, "evals", "fixtures", "demo")
+DEMO = os.path.join(ROOT, "evals", "fixtures", "demo")
 PLAN = os.path.join(DEMO, "plan.demo.json")
 LOGS = os.path.join(DEMO, "logs.demo.json")
 OUT = os.path.join(ROOT, "docs", "demo", "index.html")

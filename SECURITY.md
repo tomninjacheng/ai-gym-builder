@@ -41,10 +41,10 @@ Only the latest release on the `main` branch gets fixes.
 
 ## How we keep secrets out
 
-Every pull request runs `skill/ai-gym-builder/evals/privacy_scan.py`. It looks for personal data and for common API key and token formats, and the check fails if it finds any. You can run it yourself before you push:
+Every pull request runs `evals/privacy_scan.py`. It looks for personal data and for common API key and token formats, and the check fails if it finds any. You can run it yourself before you push:
 
 ```bash
-python3 skill/ai-gym-builder/evals/privacy_scan.py
+python3 evals/privacy_scan.py
 ```
 
 Add `--history` to also scan every past commit.

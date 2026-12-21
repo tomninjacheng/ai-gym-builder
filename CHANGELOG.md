@@ -10,6 +10,7 @@ All notable changes to this project are listed here. Dates are in the format YYY
 
 ### Changed
 
+- The evals moved from `skill/ai-gym-builder/evals/` to `evals/` at the repo root, so the plugin folder holds only what users need. The tests, the GitHub workflow, the demo builder and the docs use the new path. The evals themselves are unchanged.
 - The README leads with the live tracker page: log sets, see progress and talk to the coach through notes it answers on the page. Setup is now five numbered steps for Claude, written for people new to AI tools, with a direct download link for the skill zip.
 - Onboarding asks one question per message with options to tap (Claude's option buttons where available, a short numbered list elsewhere). No more "Batch 1, 2, 3" labels shown to the user. The safety screen uses Yes / No / Not sure options.
 - The tracker has a first-open tour (skippable, reopened from the **?** button) showing how to log a set, read progress and message the coach, plus a one-minute RPE trainer with examples and a three-question quiz.

@@ -19,7 +19,7 @@ From the repo root:
 
 ```sh
 # Offline: personas lint, validator, fixture replay check, privacy scan, tracker checks
-python3 skill/ai-gym-builder/evals/run_evals.py
+python3 evals/run_evals.py
 
 # Unit tests for the validator and this harness
 python3 -m unittest discover -s tests -v
@@ -27,14 +27,14 @@ python3 -m unittest discover -s tests -v
 # Live (costs money): simulate all 11 personas, judge them, replay the check-ins
 pip install anthropic
 ant auth login            # or set ANTHROPIC_API_KEY
-python3 skill/ai-gym-builder/evals/run_evals.py --live
+python3 evals/run_evals.py --live
 
 # Pieces on their own
-python3 skill/ai-gym-builder/evals/live.py simulate --persona p06 p07
-python3 skill/ai-gym-builder/evals/live.py judge skill/ai-gym-builder/evals/runs/<time>
-python3 skill/ai-gym-builder/evals/run_evals.py --grade skill/ai-gym-builder/evals/runs/<time>
-python3 skill/ai-gym-builder/evals/privacy_scan.py --history
-python3 skill/ai-gym-builder/evals/tracker_checks.py --page path/to/index.html
+python3 evals/live.py simulate --persona p06 p07
+python3 evals/live.py judge evals/runs/<time>
+python3 evals/run_evals.py --grade evals/runs/<time>
+python3 evals/privacy_scan.py --history
+python3 evals/tracker_checks.py --page path/to/index.html
 ```
 
 Output goes to `evals/runs/<time>/` (ignored by git): one transcript per persona, `*.judge.json` scores, `summary.json` and `summary.md` with a pass rate per layer. The live models default to `claude-opus-5-5`; change them with `EVAL_COACH_MODEL`, `EVAL_USER_MODEL` and `EVAL_JUDGE_MODEL`. Live requests turn on the API's refusal fallback, so a request a safety classifier declines is retried on another model instead of failing the run.
@@ -119,6 +119,6 @@ Matches print only the first letter and length of the term. A line that is a del
 
 `.github/workflows/evals.yml` runs the offline layers and the tracker checks on every push and pull request. The live layer runs only when started by hand from the Actions tab with `live` ticked, and needs the `ANTHROPIC_API_KEY` secret.
 
-## Why the evals live inside the skill folder
+## Why the evals live outside the skill folder
 
-The plan's file tree puts `evals/` inside `skill/ai-gym-builder/`, and the WP1 fixtures are already here. Keeping them together means a fork of the skill folder carries its own tests. The cost is that the folder is larger when someone uploads it to an assistant; the release script can leave `evals/` out of the upload zip if that matters.
+The skill folder `skill/ai-gym-builder/` is also the plugin, and a plugin ships its whole folder to every user. Users never run these tests, and the plugin directory limits what a plugin folder may hold, so the evals sit at the repo root. They read the skill from `skill/ai-gym-builder/`, so moving or renaming the skill folder means updating `SKILL` in `graders.py`, `live.py`, `run_evals.py` and `tracker_checks.py`.

@@ -21,7 +21,7 @@ Then copy the new weights and `changes` lines from `/tmp/plan.after.json` into `
 To grade the fixtures against the check-in rules:
 
 ```
-python3 replay_checkin.py fixture ../fixtures/plan.block-start.json ../../assets/tracker/plan.example.json ../fixtures/logs.two-weeks.reviewed.json --messages results/riley-two-weeks.manual-replay.json --out /tmp/fixture-result.json
+python3 replay_checkin.py fixture ../fixtures/plan.block-start.json ../../skill/ai-gym-builder/assets/tracker/plan.example.json ../fixtures/logs.two-weeks.reviewed.json --messages results/riley-two-weeks.manual-replay.json --out /tmp/fixture-result.json
 python3 replay_checkin.py grade expected.riley-two-weeks.json /tmp/fixture-result.json
 ```
 

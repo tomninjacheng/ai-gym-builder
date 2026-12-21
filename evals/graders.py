@@ -19,7 +19,7 @@ import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SKILL = os.path.dirname(HERE)
+SKILL = os.path.join(os.path.dirname(HERE), "skill", "ai-gym-builder")
 sys.path.insert(0, os.path.join(SKILL, "scripts"))
 
 import validate_plan as vp  # noqa: E402
